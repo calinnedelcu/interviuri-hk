@@ -55,6 +55,15 @@
 <li>Porțile NAND și NOR sunt universale.</li>
 </ul>
 </div></details>
+<details class="fc"><summary>Senzorul camerei și zgomotul <span class="small mut">(statement, paragraful 8)</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul class="small">
+<li><b>Senzorul CMOS:</b> fiecare pixel e o fotodiodă care transformă lumina în sarcină electrică; semnalul e amplificat și digitizat de un convertor analog-digital (ADC).</li>
+<li><b>Zgomotul fotonic</b> (shot noise): fotonii sosesc aleator, după o distribuție Poisson, deci zgomotul crește ca √N. La lumină slabă raportul semnal/zgomot e mic.</li>
+<li><b>Zgomotul de citire</b> (read noise) vine din electronica de citire și amplificare; <b>curentul de întuneric</b> (dark current) sunt electroni generați termic, care cresc cu temperatura și cu timpul de expunere.</li>
+<li><b>După senzor:</b> cuantizarea din ADC, apoi compresia video adaugă artefacte. Voi ați potrivit „noise and compression” la filmări reale.</li>
+<li><b class="t i">inferență</b> „Without modelling the sensor” înseamnă că ați imitat statistic zgomotul din imagine, fără să simulați cauzele de mai sus.</li>
+</ul>
+</div></details>
 <details class="fc"><summary>IoT, smart city, 5G<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <ul class="small">
 <li><b>IoT:</b> obiecte cu senzori sau actuatoare, conectate la rețea, care trimit date și pot fi controlate de la distanță.</li>
