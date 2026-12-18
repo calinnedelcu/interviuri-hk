@@ -354,3 +354,17 @@ select{font-size:14.5px;min-height:38px;padding:6px 32px 6px 12px;border:1px sol
 @media(max-width:600px){.hubpage .topbar .brand b{display:none}}
 @media(prefers-reduced-motion:reduce){.hcard,.hc-go svg.i{transition:none}}
 @media(max-width:700px){.res{position:fixed;top:calc(64px + env(safe-area-inset-top,0px));left:12px;right:12px;width:auto;max-height:calc(100vh - 96px)}}
+/* code blocks (Programare) */
+.cb{margin:12px 0 8px}
+.cbl{display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:4px}
+@media(max-width:600px){pre.code{font-size:12px;padding:10px 12px}}
+pre.code{margin:0;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);border-radius:8px;font:13px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;tab-size:4}
+pre.code code{background:none;padding:0;font:inherit;overflow-wrap:normal;white-space:pre}
+.io{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin:8px 0 10px}
+.io small{display:block;font-size:12px;font-weight:600;color:var(--mut);margin-bottom:4px}
+.io pre{margin:0;padding:9px 12px;border:1px dashed var(--line2);border-radius:8px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto}
+details.ans{margin:8px 0 10px}
+details.ans>summary{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--line2);border-radius:8px;cursor:pointer;font-size:14px;font-weight:500;list-style:none}
+details.ans>summary::-webkit-details-marker{display:none}
+details.ans[open]>summary{background:var(--bg3)}
+.fc .b ol,.fc .b ul{margin-top:6px}
