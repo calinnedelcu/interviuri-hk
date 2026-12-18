@@ -31,34 +31,12 @@
 <article class="doc">
 <nav class="crumbs" aria-label="Unde ești"><a href="index.html">Acasă</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Pregătire</span></nav>
 <h1>Tehnicul de recapitulat</h1>
-<p class="lede">Citește întrebarea, răspunde în gând sau cu voce tare, apoi deschide cardul. Sunt întrebările tehnice raportate la Computing &amp; AI, plus ce poate veni din aplicația ta.</p>
-<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~2 min de citit</span><button class="learn" type="button" data-p="tehnic" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
+<p class="lede">Citește întrebarea, răspunde în gând sau cu voce tare, apoi deschide cardul. Zarurile, computing vs CS, AI și ce poate veni din aplicația ta; conceptele de programare sunt pe pagina <a href="programare.html">Programare</a>.</p>
+<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~1 min de citit</span><button class="learn" type="button" data-p="tehnic" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
 
 <div class="content">
 <div class="acc-top"><button class="btn" type="button" id="openall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg><span>Deschide tot</span></button></div>
 <div class="acc">
-<details class="fc"><summary>Array vs list <span class="small mut">(dec. 2026)</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul class="small">
-<li><b>Array</b> (<code>int v[100]</code>): elementele stau unul după altul în memorie, dimensiunea e fixă. <code>v[i]</code> e O(1); inserarea sau ștergerea la mijloc mută restul: O(n).</li>
-<li><b>Listă înlănțuită:</b> fiecare nod ține valoarea și un pointer la următorul; crește cât vrei. Inserarea e O(1) odată ce ai ajuns la poziție, dar ca să ajungi la al k-lea element parcurgi lista: O(n). Pointerii ocupă memorie în plus.</li>
-<li><b>În Python:</b> <code>list</code> e un array dinamic de referințe; își schimbă singur mărimea, ține tipuri diferite, <code>append</code> e O(1) în medie. Un array NumPy are un singur tip și memorie continuă.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>High-level vs low-level <span class="small mut">(feb. 2026)</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul class="small">
-<li><b>Low-level:</b> codul mașină și asamblarea. Depind de procesor, sunt rapide și îți dau control total.</li>
-<li><b>High-level</b> (Python, Java, C++): aproape de limbajul omului, ascund regiștrii și adresele, merg pe mai multe sisteme, au nevoie de compilator sau interpretor.</li>
-<li>C și C++ sunt numite uneori „middle-level”: pointeri și memorie gestionată manual.</li>
-<li>C++ se compilează direct în cod mașină. CPython compilează în bytecode, pe care îl rulează interpretorul.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>for vs while <span class="small mut">(2021)</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul class="small">
-<li><code>for</code> când știi câți pași faci; inițializarea, condiția și pasul stau pe o linie.</li>
-<li><code>while</code> când repeți până se schimbă o condiție: cifrele unui număr, citirea până la sfârșitul fișierului.</li>
-<li>Orice <code>for</code> se poate scrie cu <code>while</code>. <code>do-while</code> se execută cel puțin o dată.</li>
-</ul>
-</div></details>
 <details class="fc"><summary>Două zaruri, suma 11 <span class="small mut">(2021)</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <ul class="small">
 <li>Doar (5,6) și (6,5): 2/36 = <b>1/18 ≈ 5,6%</b>.</li>
@@ -75,7 +53,7 @@
 <li><b>F1</b> = 2·P·R / (P + R).</li>
 <li><b>Cuantizare int8</b> pe Coral: greutățile și activările trec din float32 în întregi pe 8 biți; modelul e mai mic și mai rapid, cu o mică pierdere de acuratețe.</li>
 <li><b>YOLO:</b> detector care prezice cutiile și clasele dintr-o singură trecere prin rețea.</li>
-<li><b>Restul</b> (Big O, sortări, recursie, OOP, programe scurte): pe pagina <a href="programare.html">Programare</a>.</li>
+<li><b>Conceptele de programare</b> (array vs list, Big O, structuri de date, OOP): pe pagina <a href="programare.html">Programare</a>.</li>
 </ul>
 </div></details>
 </div>

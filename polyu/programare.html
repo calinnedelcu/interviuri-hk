@@ -30,40 +30,652 @@
 <div class="page has-rail">
 <article class="doc">
 <nav class="crumbs" aria-label="Unde ești"><a href="index.html">Acasă</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Pregătire</span></nav>
-<h1>Întrebări de programare</h1>
-<p class="lede">La Computing &amp; AI s-au raportat 1–2 întrebări tehnice ușoare, puse oral. Pagina are întâi ce s-a întrebat la PolyU, apoi conceptele și programele scurte care apar la interviurile de CS din Hong Kong. Tot codul a fost compilat și rulat; ce scrie la „Afișează” e ieșirea reală.</p>
-<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~24 min de citit</span><button class="learn" type="button" data-p="programare" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
-<details class="toc-m"><summary>Pe această pagină <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav class="toc"><a href="#ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</a><a href="#daca-iti-dau-o-problema">Dacă îți dau o problemă</a><a href="#experienta-ta-de-programare">Experiența ta de programare</a><a href="#concepte">Concepte</a><a href="#programe-scurte">Programe scurte</a><a href="#ce-afiseaza">Ce afișează?</a></nav></details>
+<h1>Programare: conceptele</h1>
+<p class="lede">Fără cod. Fiecare concept e explicat în cuvinte, cu o imagine ușor de ținut minte, faptele de știut și întrebări cu care te verifici. Codul îl ai în lecțiile tale pbinfo.</p>
+<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~35 min de citit</span><button class="learn" type="button" data-p="programare" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
+<details class="toc-m"><summary>Pe această pagină <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav class="toc"><a href="#ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</a><a href="#cum-inveti-de-aici">Cum înveți de aici</a><a href="#1-bazele">1. Bazele</a><a href="#2-complexitatea">2. Complexitatea</a><a href="#3-structuri-de-date">3. Structuri de date</a><a href="#4-algoritmi">4. Algoritmi</a><a href="#5-memoria-si-numerele">5. Memoria și numerele</a><a href="#6-programarea-orientata-pe-obiecte">6. Programarea orientată pe obiecte</a><a href="#7-limbaje-si-unelte">7. Limbaje și unelte</a><a href="#probleme-clasice-in-cuvinte">Probleme clasice, în cuvinte</a><a href="#recapitulare">Recapitulare</a><a href="#cum-vorbesti-despre-cod">Cum vorbești despre cod</a><a href="#experienta-ta-de-programare">Experiența ta de programare</a></nav></details>
 <div class="content">
 
 <h3 id="ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</h3>
 <div class="tw"><table class="stack">
-<thead><tr><th>Întrebarea</th><th>Când și unde</th><th>Unde o găsești</th></tr></thead>
+<thead><tr><th>Întrebarea</th><th>Când și unde</th><th>Cardul</th></tr></thead>
 <tbody>
-<tr><td>What is an array? Array vs list?</td><td>11 dec. 2026, Computing &amp; AI, candidat internațional</td><td><a href="tehnic.html">Tehnic</a></td></tr>
-<tr><td>High-level vs low-level language</td><td>feb. 2026, Computing &amp; AI</td><td><a href="tehnic.html">Tehnic</a></td></tr>
-<tr><td>Experiența de programare</td><td>mar. 2026, FCMS (din rezumatul Brave, încredere medie)</td><td>mai jos</td></tr>
-<tr><td>„Ce ai învățat în C++?”</td><td>2022, Telegram #7920</td><td>mai jos</td></tr>
-<tr><td>for vs while; computing vs computer science</td><td>2021, Quora</td><td><a href="tehnic.html">Tehnic</a></td></tr>
+<tr><td>What is an array? Array vs list?</td><td>11 dec. 2026, Computing &amp; AI, candidat internațional</td><td><a href="programare.html#c-array">Array și listă înlănțuită</a></td></tr>
+<tr><td>High-level vs low-level language</td><td>feb. 2026, Computing &amp; AI</td><td><a href="programare.html#c-hilo">High-level și low-level</a></td></tr>
+<tr><td>Experiența de programare</td><td>mar. 2026, FCMS (din rezumatul Brave, încredere medie)</td><td><a href="programare.html#experienta-ta-de-programare">Experiența ta</a></td></tr>
+<tr><td>„Ce ai învățat în C++?”</td><td>2022, Telegram #7920</td><td><a href="programare.html#experienta-ta-de-programare">Experiența ta</a></td></tr>
+<tr><td>for vs while</td><td>2021, Quora</td><td><a href="programare.html#c-loops">for și while</a></td></tr>
 </tbody>
 </table></div>
 <p><b class="t">relatare</b> Despre Computing &amp; AI, feb. 2026: „they usually ask technical questions but they are quite easy”. Un comentariu de pe r/HKPolyU spune că PolyU „rarely asks their applicants to solve tasks during the interview”, spre deosebire de CUHK, HKUST și HKU, dar că au existat cazuri.</p>
-<p class="small mut">Conceptele și programele de mai jos nu sunt raportate la PolyU. Vin din relatările de la interviurile de CS din Hong Kong (2023–2026, mai ales HKUST, CUHK și HKU) și din ce ai scris în CV.</p>
+<p class="small mut">Restul cardurilor nu sunt raportate la PolyU. Vin din relatările de la interviurile de CS din Hong Kong (2023–2026, mai ales HKUST, CUHK și HKU) și din ce ai scris în CV și în PS.</p>
 
-<h3 id="daca-iti-dau-o-problema">Dacă îți dau o problemă</h3>
+<h3 id="cum-inveti-de-aici">Cum înveți de aici</h3>
+<ol>
+<li>Deschide un card. Citește ideea și imaginea, apoi faptele.</li>
+<li>Închide cardul și explică-l cu voce tare, în engleză, în 2–3 propoziții. Folosește cuvintele de la „În engleză”.</li>
+<li>Răspunde la „Verifică-te” înainte să deschizi răspunsul.</li>
+<li>Apasă „O știu” doar dacă ai putut explica fără să te uiți. La final, fă <a href="programare.html#recapitulare">Recapitularea</a>: întrebările din toate cardurile, una câte una.</li>
+</ol>
+<div class="kprog"><span><b class="js-knum">0 din 30</b> carduri știute</span><div class="meter"><i class="js-kbar"></i></div></div>
+<div class="acc-top"><button class="btn" type="button" id="openall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg><span>Deschide tot</span></button></div>
+
+<h3 id="1-bazele">1. Bazele</h3>
+<div class="acc">
+<details class="fc lc" id="c-hilo" data-t="High-level și low-level"><summary>High-level și low-level <span class="hot">raportat la PolyU, feb. 2026</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Cât de aproape e limbajul de procesor. Low-level e aproape de ce execută procesorul; high-level e aproape de cum gândește omul.</p>
+<p class="vz"><b>Imaginează-ți:</b> low-level e să-i spui unui bucătar fiecare mișcare a mâinii. High-level e să-i dai rețeta.</p>
+<ul>
+<li><b>Low-level:</b> codul mașină, adică instrucțiunile binare pe care le execută procesorul, și limbajul de asamblare, adică aceleași instrucțiuni scrise cu nume. Depind de procesor, îți dau control total și sunt greu de scris.</li>
+<li><b>High-level:</b> Python, Java, C++. Ascund regiștrii și adresele, merg pe mai multe sisteme și au nevoie de un compilator sau de un interpretor.</li>
+<li>C și C++ sunt numite uneori „middle-level”: au pointeri și memoria o gestionezi tu.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>machine code</i> <i>assembly</i> <i>abstraction</i> <i>portable</i> <i>hardware-specific</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce e Python mai high-level decât C++?</summary><div class="qa-a">Ascunde mai mult: memoria se eliberează singură, tipurile nu se declară și nu lucrezi cu pointeri.</div></details>
+<details class="qa"><summary>Ce e limbajul de asamblare?</summary><div class="qa-a">Instrucțiunile procesorului scrise cu nume (de ex. MOV, ADD) în loc de biți. Fiecare corespunde aproape una la una unei instrucțiuni din codul mașină.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-comp" data-t="Compilat și interpretat"><summary>Compilat și interpretat<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Cine traduce programul în instrucțiuni pentru procesor și când o face.</p>
+<p class="vz"><b>Imaginează-ți:</b> compilatorul e un traducător care traduce toată cartea o dată, înainte s-o citești. Interpretorul e un translator care traduce propoziție cu propoziție, în timp ce vorbești.</p>
+<ul>
+<li><b>Compilat (C++):</b> tot programul devine cod mașină înainte să-l rulezi. Rulează repede, iar greșelile de sintaxă și de tip le afli la compilare.</li>
+<li><b>Interpretat (Python):</b> CPython compilează întâi în bytecode, apoi interpretorul îl execută pas cu pas. Pornești imediat, dar rulează mai încet.</li>
+<li><b>Java e la mijloc:</b> se compilează în bytecode, pe care îl rulează mașina virtuală Java (JVM). Aceasta compilează din mers în cod mașină părțile folosite des (JIT).</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>compiler</i> <i>interpreter</i> <i>bytecode</i> <i>virtual machine</i> <i>compile time</i> <i>runtime</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce rulează C++ mai repede decât Python?</summary><div class="qa-a">E tradus în cod mașină o singură dată, dinainte, iar tipurile se știu la compilare. Python verifică tipurile și execută bytecode-ul la fiecare pas, în timpul rulării.</div></details>
+<details class="qa"><summary>Prin ce diferă o eroare de compilare de una de rulare?</summary><div class="qa-a">La compilare, codul e scris greșit (sintaxă, tipuri) și nici nu pornește. La rulare (runtime), programul pornește, dar cade în timpul execuției, de ex. la o împărțire la zero.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-loops" data-t="for și while"><summary>for și while <span class="hot">raportat la PolyU, 2021</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Amândouă repetă instrucțiuni. Diferența: știi sau nu dinainte de câte ori.</p>
+<p class="vz"><b>Imaginează-ți:</b> for e „fă 10 flotări”. while e „aleargă până obosești”.</p>
+<ul>
+<li><b>for:</b> când știi numărul de pași. Inițializarea, condiția și pasul stau pe aceeași linie. Exemplu: parcurgi un tablou cu n elemente.</li>
+<li><b>while:</b> când repeți până se schimbă o condiție. Exemplu: tai cifrele unui număr până rămâne 0, sau citești până la sfârșitul fișierului.</li>
+<li>Orice for se poate scrie ca while.</li>
+<li><b>do-while</b> verifică condiția la final, deci rulează cel puțin o dată. Exemplu: un meniu afișat măcar o dată.</li>
+<li>Bucla infinită: condiția nu devine niciodată falsă.</li>
+<li>În Python, for merge direct peste elementele unei liste, nu doar peste indici.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>loop</i> <i>iteration</i> <i>condition</i> <i>infinite loop</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce buclă folosești ca să numeri cifrele unui număr și de ce?</summary><div class="qa-a">while: nu știi dinainte câte cifre are. Tai ultima cifră, împărțind la 10, până numărul devine 0.</div></details>
+<details class="qa"><summary>Prin ce diferă do-while?</summary><div class="qa-a">Verifică condiția după ce execută corpul, deci corpul rulează cel puțin o dată.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="2-complexitatea">2. Complexitatea</h3>
+<div class="acc">
+<details class="fc lc" id="c-bigo" data-t="Big O"><summary>Big O <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Cum crește timpul, sau memoria, când crește mărimea datelor n. Se dă pentru cel mai rău caz și fără constante.</p>
+<p class="vz"><b>Imaginează-ți:</b> cauți un nume în cartea de telefon. Dacă te uiți pagină cu pagină, e O(n). Dacă deschizi la mijloc și înjumătățești de fiecare dată, e O(log n). O carte de două ori mai groasă îți dublează timpul în primul caz, iar în al doilea îți adaugă un singur pas.</p>
+<ul>
+<li><b>De la rapid la lent:</b> O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n) &lt; O(n²) &lt; O(2ⁿ).</li>
+<li><b>Exemple:</b>
+<ul>
+<li>O(1): accesul la al i-lea element dintr-un tablou;</li>
+<li>O(log n): căutarea binară;</li>
+<li>O(n): maximul;</li>
+<li>O(n log n): o sortare bună;</li>
+<li>O(n²): două bucle una în alta;</li>
+<li>exponențial: Fibonacci recursiv, fără memorare.</li>
+</ul></li>
+<li>Constantele și termenii mici nu contează: 3n + 5 e O(n).</li>
+<li>Memoria se măsoară la fel. „In place” înseamnă O(1) memorie în plus.</li>
+<li><b>Regula din concursuri:</b> C++ face în jur de 10⁸ operații simple pe secundă. Pentru n = 10⁶, O(n log n) merge, dar O(n²) nu (10¹² operații).</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>time complexity</i> <i>space complexity</i> <i>worst case</i> <i>constant</i> <i>logarithmic</i> <i>linear</i> <i>quadratic</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce complexitate are găsirea maximului într-un tablou nesortat și de ce nu poate fi mai bună?</summary><div class="qa-a">O(n). Trebuie să te uiți la fiecare element măcar o dată, altfel maximul poate fi exact cel sărit.</div></details>
+<details class="qa"><summary>Două bucle una în alta, fiecare până la n. Ce complexitate au?</summary><div class="qa-a">O(n²): pentru fiecare din cele n treceri ale buclei din afară, bucla din interior face n pași.</div></details>
+<details class="qa"><summary>De ce e O(log n) atât de rapid?</summary><div class="qa-a">La fiecare pas problema se înjumătățește. Pentru un milion de elemente sunt cam 20 de pași, pentru un miliard cam 30.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="3-structuri-de-date">3. Structuri de date</h3>
+<div class="acc">
+<details class="fc lc" id="c-array" data-t="Array și listă"><summary>Array și listă înlănțuită <span class="hot">raportat la PolyU, dec. 2026</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Două feluri de a ține o secvență de elemente: unul lângă altul în memorie, sau legate prin pointeri.</p>
+<p class="vz"><b>Imaginează-ți:</b> array-ul e o stradă cu case numerotate: mergi direct la numărul 57. Lista înlănțuită e o vânătoare de comori: fiecare bilet îți spune unde e următorul, deci ca să ajungi la al 57-lea treci prin toate.</p>
+<ul>
+<li><b>Array:</b> elemente de același tip, unul după altul în memorie, cu dimensiune fixă.
+<ul>
+<li>Accesul la al i-lea element e O(1), pentru că adresa se calculează direct.</li>
+<li>Inserarea sau ștergerea la mijloc mută restul elementelor: O(n).</li>
+</ul></li>
+<li><b>Listă înlănțuită:</b> fiecare nod ține valoarea și un pointer la nodul următor; crește și scade cât vrei.
+<ul>
+<li>Inserarea sau ștergerea e O(1) odată ce ai ajuns la poziție.</li>
+<li>Ca să ajungi la al k-lea nod parcurgi lista: O(n).</li>
+<li>Pointerii ocupă memorie în plus.</li>
+</ul></li>
+<li><b>„list” din Python nu e o listă înlănțuită:</b> e un array dinamic care își mărește singur capacitatea și poate ține tipuri diferite. Adăugarea la final e O(1) în medie.</li>
+<li><b>Când alegi ce:</b> dacă accesezi des după poziție, array. Dacă inserezi și ștergi des la început sau la mijloc, listă înlănțuită.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>contiguous memory</i> <i>fixed size</i> <i>random access</i> <i>node</i> <i>pointer</i> <i>dynamic array</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce e accesul la al i-lea element O(1) într-un array?</summary><div class="qa-a">Elementele stau la rând și au aceeași mărime, deci adresa lui = adresa de început + i × mărimea unui element. Nu parcurgi nimic.</div></details>
+<details class="qa"><summary>Vrei să inserezi des la începutul secvenței. Ce alegi?</summary><div class="qa-a">Lista înlănțuită: inserarea la început e O(1). Într-un array ar trebui să muți toate elementele, adică O(n).</div></details>
+<details class="qa"><summary>E „list” din Python o listă înlănțuită?</summary><div class="qa-a">Nu. E un array dinamic de referințe: când se umple, alocă unul mai mare și copiază elementele.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-stack" data-t="Stiva și coada"><summary>Stiva și coada <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Două reguli despre cine iese primul.</p>
+<p class="vz"><b>Imaginează-ți:</b> stiva e un teanc de farfurii: o iei pe cea de sus, adică ultima pusă. Coada e coada la casă: e servit primul cel care a venit primul.</p>
+<ul>
+<li><b>Stivă (stack), LIFO:</b> ultimul intrat iese primul. push pune sus, pop scoate de sus, top arată ce e sus. Toate trei sunt O(1).</li>
+<li><b>Coadă (queue), FIFO:</b> primul intrat iese primul. push adaugă la sfârșit, pop scoate din față; amândouă O(1).</li>
+<li><b>Unde apare stiva:</b> undo, butonul Back din browser, stiva de apeluri a funcțiilor, verificarea parantezelor.</li>
+<li><b>Unde apare coada:</b> coada la imprimantă, cereri servite în ordinea sosirii, parcurgerea în lățime (BFS).</li>
+<li>La școală le-ai făcut cu un tablou: stiva are un indice pentru vârf, coada are doi, pentru început și sfârșit.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>LIFO</i> <i>FIFO</i> <i>push</i> <i>pop</i> <i>top / peek</i> <i>front</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Pui 1, 2, 3 într-o stivă și într-o coadă. În ce ordine ies?</summary><div class="qa-a">Din stivă 3, 2, 1. Din coadă 1, 2, 3.</div></details>
+<details class="qa"><summary>Cum verifici cu o stivă dacă parantezele sunt închise corect?</summary><div class="qa-a">Faci push la fiecare paranteză deschisă. La una închisă, în vârf trebuie să fie perechea ei, pe care o scoți cu pop. La final stiva trebuie să fie goală.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-hash" data-t="Hash table"><summary>Hash table (dicționar) <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Găsești o valoare după cheia ei aproape instant, fără să cauți prin toate.</p>
+<p class="vz"><b>Imaginează-ți:</b> garderoba unui teatru. Lași haina și primești un număr; cu numărul, garderobiera merge direct la cuier, fără să caute prin toate hainele.</p>
+<ul>
+<li>O <b>funcție hash</b> transformă cheia (de ex. un nume) într-un număr, folosit ca indice într-un tablou.</li>
+<li><b>Coliziune:</b> două chei ajung la același indice. Se rezolvă cu o listă în fiecare căsuță (chaining) sau căutând altă căsuță liberă (open addressing).</li>
+<li>Căutarea, inserarea și ștergerea sunt O(1) în medie și O(n) în cel mai rău caz, când multe chei cad în aceeași căsuță.</li>
+<li>Nu păstrează cheile în ordine sortată.</li>
+<li>În Python sunt dict și set; în C++, unordered_map. Vectorul de frecvență e cazul cel mai simplu: cheia e chiar indicele.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>key-value pair</i> <i>hash function</i> <i>collision</i> <i>average O(1)</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce poate ajunge căutarea într-un hash table la O(n)?</summary><div class="qa-a">Dacă multe chei cad în aceeași căsuță, trebuie verificate una câte una. O funcție hash bună le împrăștie uniform.</div></details>
+<details class="qa"><summary>Când folosești un dicționar în loc de un tablou?</summary><div class="qa-a">Când cheile nu sunt numere mici și consecutive: nume, coduri sau câteva valori dintr-un interval uriaș.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-tree" data-t="Arbori"><summary>Arbori <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">O structură ierarhică: un nod rădăcină, iar fiecare nod are copii.</p>
+<p class="vz"><b>Imaginează-ți:</b> folderele din calculator: un folder conține alte foldere, care conțin la rândul lor altele.</p>
+<ul>
+<li><b>Arbore binar:</b> fiecare nod are cel mult doi copii, stâng și drept. Nodurile fără copii sunt frunze.</li>
+<li><b>Arbore binar de căutare (BST):</b> în stânga fiecărui nod sunt valori mai mici, în dreapta valori mai mari. Cauți ca la căutarea binară: compari și mergi la stânga sau la dreapta.</li>
+<li>Căutarea costă cât înălțimea arborelui: O(log n) dacă e echilibrat, O(n) dacă degenerează într-un lanț (de ex. când inserezi valori deja sortate).</li>
+<li><b>Parcurgeri:</b> preordine (nod, stânga, dreapta), inordine (stânga, nod, dreapta) și postordine (stânga, dreapta, nod). Inordinea unui BST dă valorile sortate.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>root</i> <i>node</i> <i>leaf</i> <i>height</i> <i>binary search tree</i> <i>balanced</i> <i>traversal</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Inserezi 1, 2, 3, 4, 5, în ordinea asta, într-un BST. Ce se întâmplă?</summary><div class="qa-a">Fiecare valoare merge în dreapta celei dinainte, deci arborele devine un lanț și căutarea e O(n).</div></details>
+<details class="qa"><summary>Ce parcurgere a unui BST dă valorile sortate?</summary><div class="qa-a">Inordinea: subarborele stâng, nodul, apoi subarborele drept.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-graph" data-t="Grafuri"><summary>Grafuri și drumul cel mai scurt <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Noduri legate prin muchii, cu care modelezi rețele.</p>
+<p class="vz"><b>Imaginează-ți:</b> harta metroului. Stațiile sunt noduri, iar legăturile dintre stații sunt muchii.</p>
+<ul>
+<li>Muchiile pot avea direcție (graf orientat) și cost (graf ponderat, de ex. distanța în km).</li>
+<li><b>Cum îl ții în memorie:</b> o matrice de adiacență, n × n (O(n²) memorie), sau liste de vecini (memorie cât numărul de muchii).</li>
+<li><b>BFS</b> (parcurgerea în lățime) folosește o coadă și merge nivel cu nivel. Găsește drumul cel mai scurt când muchiile n-au cost.</li>
+<li><b>DFS</b> (în adâncime) folosește o stivă sau recursivitate. E bun pentru componente conexe și cicluri.</li>
+<li><b>Dijkstra</b> găsește drumul cel mai scurt când muchiile au costuri pozitive.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>vertex / node</i> <i>edge</i> <i>directed</i> <i>weighted</i> <i>BFS</i> <i>DFS</i> <i>shortest path</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Vrei numărul minim de stații între două stații de metrou. Ce algoritm folosești?</summary><div class="qa-a">BFS: toate legăturile contează la fel, iar BFS ajunge la fiecare stație pe drumul cu cele mai puține muchii.</div></details>
+<details class="qa"><summary>Și dacă vrei distanța minimă în kilometri?</summary><div class="qa-a">Dijkstra, pentru că muchiile au costuri diferite, toate pozitive.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="4-algoritmi">4. Algoritmi</h3>
+<div class="acc">
+<details class="fc lc" id="c-search" data-t="Căutarea binară"><summary>Căutarea liniară și căutarea binară <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Căutarea liniară se uită la fiecare element. Căutarea binară lucrează pe date sortate și înjumătățește zona la fiecare pas.</p>
+<p class="vz"><b>Imaginează-ți:</b> ghicești un număr între 1 și 100, iar celălalt îți spune „mai mare” sau „mai mic”. Dacă spui mereu mijlocul, ghicești din cel mult 7 încercări.</p>
+<ul>
+<li><b>Liniară:</b> O(n). Merge pe orice tablou.</li>
+<li><b>Binară:</b> merge doar pe un tablou sortat. Compari cu mijlocul: dacă e mai mic decât ce cauți, păstrezi jumătatea dreaptă, altfel pe cea stângă. O(log n).</li>
+<li><b>Exemplu:</b> cauți 9 în 1 3 4 7 9 11 15 20.
+<ul>
+<li>Mijlocul e 7, mai mic decât 9, deci rămân 9 11 15 20.</li>
+<li>Noul mijloc e 11, mai mare decât 9, deci rămâne 9.</li>
+<li>L-ai găsit din 3 comparații.</li>
+</ul></li>
+<li>Mijlocul se calculează ca stânga + (dreapta − stânga) / 2. Așa nu depășești int-ul la tablouri uriașe.</li>
+<li>Dacă tabloul nu e sortat și cauți o singură dată, sortarea (O(n log n)) costă mai mult decât o căutare liniară.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>linear search</i> <i>binary search</i> <i>sorted</i> <i>halve the range</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Câți pași face căutarea binară pe un milion de elemente?</summary><div class="qa-a">Cel mult 20, pentru că 2²⁰ ≈ 1,05 milioane.</div></details>
+<details class="qa"><summary>De ce nu merge căutarea binară pe un tablou nesortat?</summary><div class="qa-a">Când compari cu mijlocul, nu știi în ce jumătate e elementul, deci nu poți arunca nicio jumătate.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-sort" data-t="Sortările"><summary>Sortările <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Cum pui elementele în ordine și cât costă fiecare metodă.</p>
+<p class="vz"><b>Imaginează-ți:</b> bubble sort e ca bulele dintr-un pahar: la fiecare trecere, cel mai mare element urcă la capăt. Merge sort e ca două teancuri de cărți deja sortate, pe care le combini luând mereu cartea mai mică de deasupra.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Metoda</th><th>Cum lucrează</th><th>Timp</th><th>Stabilă</th></tr></thead>
+<tbody>
+<tr><td>Bubble sort</td><td>schimbă vecinii aflați în ordine greșită; se oprește dacă o trecere nu schimbă nimic</td><td>O(n²); O(n) pe un tablou deja sortat</td><td>da</td></tr>
+<tr><td>Selection sort</td><td>caută minimul și îl pune pe prima poziție liberă</td><td>O(n²) mereu</td><td>nu</td></tr>
+<tr><td>Insertion sort</td><td>ia fiecare element și îl inserează la locul lui în partea deja sortată, ca la cărțile de joc</td><td>O(n²); O(n) dacă e aproape sortat</td><td>da</td></tr>
+<tr><td>Merge sort</td><td>împarte în două, sortează fiecare jumătate, apoi le interclasează</td><td>O(n log n) mereu; O(n) memorie în plus</td><td>da</td></tr>
+<tr><td>Quick sort</td><td>alege un pivot, pune în stânga ce e mai mic și în dreapta ce e mai mare, apoi repetă pe fiecare parte</td><td>O(n log n) în medie, O(n²) în cel mai rău caz</td><td>nu</td></tr>
+</tbody>
+</table></div>
+<ul>
+<li><b>Stabilă:</b> elementele egale își păstrează ordinea inițială. Contează când sortezi după un criteriu, de ex. elevi după notă.</li>
+<li>sort din C++ și sorted din Python sunt O(n log n); cea din Python e și stabilă.</li>
+<li><b>Exemplu, bubble sort pe 5 1 4 2 8 0:</b> după prima trecere ai 1 4 2 5 0 8, iar 8 a ajuns la final.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>stable</i> <i>in place</i> <i>pivot</i> <i>merge</i> <i>divide and conquer</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce e merge sort mereu O(n log n)?</summary><div class="qa-a">Tabloul se înjumătățește de log n ori, iar pe fiecare nivel interclasarea trece prin toate cele n elemente.</div></details>
+<details class="qa"><summary>Când e quick sort lent?</summary><div class="qa-a">Când pivotul împarte prost, adică e mereu cel mai mic sau cel mai mare element (de ex. pe un tablou deja sortat, cu primul element ca pivot). Atunci sunt n niveluri, deci O(n²).</div></details>
+<details class="qa"><summary>Ce înseamnă că o sortare e stabilă?</summary><div class="qa-a">Două elemente egale rămân în aceeași ordine în care erau înainte de sortare.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-rec" data-t="Recursivitatea"><summary>Recursivitatea <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">O funcție care se apelează pe ea însăși pe o problemă mai mică, până ajunge la un caz simplu.</p>
+<p class="vz"><b>Imaginează-ți:</b> păpușile rusești. Deschizi una și găsești una mai mică, până la ultima, care nu se mai deschide. Ultima păpușă e condiția de oprire.</p>
+<ul>
+<li><b>Are două părți:</b> condiția de oprire (base case) și apelul pe o problemă mai mică. Fără oprire, apelurile nu se mai termină.</li>
+<li>Fiecare apel ocupă loc pe stiva de apeluri (call stack). Prea multe apeluri unul în altul înseamnă stack overflow.</li>
+<li><b>Exemplu:</b> n! = n · (n − 1)!, cu 0! = 1. 20! încă încape în long long, 21! nu mai încape.</li>
+<li>Fibonacci recursiv recalculează aceleași valori: fib(30) face 2.692.537 de apeluri. Cu o buclă sunt 30 de pași.</li>
+<li><b>Memoization:</b> ții minte rezultatele deja calculate, iar Fibonacci devine O(n).</li>
+<li>Orice recursie se poate scrie și iterativ, la nevoie cu o stivă proprie.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>base case</i> <i>recursive call</i> <i>call stack</i> <i>stack overflow</i> <i>memoization</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce se întâmplă dacă uiți condiția de oprire?</summary><div class="qa-a">Funcția se apelează la nesfârșit, până se umple stiva de apeluri: stack overflow.</div></details>
+<details class="qa"><summary>De ce e lent Fibonacci recursiv?</summary><div class="qa-a">fib(n) cheamă fib(n − 1) și fib(n − 2), care recalculează de multe ori aceleași valori. Numărul de apeluri crește exponențial.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-methods" data-t="Metode de rezolvare"><summary>Metode de rezolvare <span>„What algorithms do you know?”</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Patru feluri generale de a ataca o problemă.</p>
+<ul>
+<li><b>Divide et impera</b> (divide and conquer): împarți problema în bucăți, le rezolvi separat și combini rezultatele. Exemple: merge sort, căutarea binară.</li>
+<li><b>Greedy:</b> la fiecare pas alegi ce pare cel mai bun acum și nu te mai întorci. E rapid, dar nu mereu corect. Exemplu: restul în monede, luând mereu moneda cea mai mare care încape.</li>
+<li><b>Programare dinamică</b> (dynamic programming): subproblemele se repetă, așa că rezolvi fiecare o singură dată și păstrezi rezultatul într-un tablou. Exemple: Fibonacci cu memorare, cel mai lung subșir comun.</li>
+<li><b>Backtracking:</b> construiești soluția pas cu pas și te întorci când un pas nu mai poate duce la o soluție. Exemple: permutările, problema celor 8 regine, sudoku. E adesea exponențial.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>divide and conquer</i> <i>greedy</i> <i>dynamic programming</i> <i>backtracking</i> <i>optimal</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ai monede de 1, 3 și 4 și vrei suma 6 din cât mai puține monede. Ce dă greedy și e corect?</summary><div class="qa-a">Greedy ia 4, apoi 1 și 1: 3 monede. Optim e 3 + 3, adică 2 monede. Deci greedy nu e mereu corect; programarea dinamică găsește optimul.</div></details>
+<details class="qa"><summary>Prin ce diferă programarea dinamică de divide et impera?</summary><div class="qa-a">La programarea dinamică subproblemele se repetă, deci le păstrezi rezultatele. La divide et impera bucățile sunt independente.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="5-memoria-si-numerele">5. Memoria și numerele</h3>
+<div class="acc">
+<details class="fc lc" id="c-mem" data-t="Memoria și pointerii"><summary>Memoria: stivă, heap, pointeri <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Unde stau variabilele și cine le eliberează.</p>
+<p class="vz"><b>Imaginează-ți:</b> pointerul e adresa scrisă pe un bilet, nu casa în sine. Referința e o poreclă: alt nume pentru aceeași persoană.</p>
+<ul>
+<li><b>Stiva (stack):</b> ține variabilele locale ale funcțiilor, care se eliberează singure când funcția se termină. E rapidă, dar mică.</li>
+<li><b>Heap-ul:</b> memoria pe care o ceri cu new și o eliberezi cu delete. Îți trebuie când afli mărimea abia la rulare sau când datele trebuie să existe și după ce funcția se termină.</li>
+<li><b>Memory leak:</b> aloci memorie și uiți s-o eliberezi, deci programul consumă tot mai mult.</li>
+<li><b>Pointer:</b> o variabilă care ține adresa altei variabile. Dacă citești ce e la adresa unui pointer nul, comportamentul e nedefinit; de obicei programul se oprește (segmentation fault).</li>
+<li><b>Referință:</b> alt nume pentru o variabilă care există deja. Nu poate fi nulă și nu poate fi mutată pe altă variabilă.</li>
+<li><b>Prin valoare sau prin referință:</b> prin valoare, funcția primește o copie; prin referință, schimbă chiar variabila ta.</li>
+<li><b>Variabila locală static</b> e creată o singură dată și își păstrează valoarea între apeluri. Stă în zona statică, nu pe stivă.</li>
+<li>Pe un sistem de 64 de biți, un pointer are 8 octeți, un int are 4, iar un long long are 8.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>stack</i> <i>heap</i> <i>pointer</i> <i>reference</i> <i>dynamic allocation</i> <i>memory leak</i> <i>null pointer</i> <i>pass by value / by reference</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce ai nevoie de alocare dinamică?</summary><div class="qa-a">Când nu știi mărimea la compilare (de ex. n citit de la tastatură) sau când datele trebuie să existe și după ce funcția se termină.</div></details>
+<details class="qa"><summary>O funcție primește un număr prin valoare și îi adaugă 10. Se schimbă variabila din main?</summary><div class="qa-a">Nu: funcția a modificat o copie. Prin referință, s-ar schimba.</div></details>
+<details class="qa"><summary>O funcție are o variabilă locală static care crește cu 1 la fiecare apel și o returnează. Ce returnează la al treilea apel?</summary><div class="qa-a">3, pentru că variabila nu se reinițializează. Fără static, ar returna 1 de fiecare dată.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-num" data-t="Tipuri și numere"><summary>Tipuri și numere <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Fiecare tip are o mărime fixă, deci are și limite. Capcanele vin din împărțire, din depășire și din numerele reale.</p>
+<p class="vz"><b>Imaginează-ți:</b> kilometrajul unei mașini vechi, care după 99999 trece la 00000. Depășirea e la fel, doar că un int sare de obicei la un număr negativ.</p>
+<ul>
+<li><b>Limitele:</b> int are 32 de biți, de la −2.147.483.648 la 2.147.483.647, adică cam ±2,1 miliarde. long long are 64 de biți și ajunge la aproximativ 9,2·10¹⁸.</li>
+<li><b>unsigned</b> ține doar valori ≥ 0; unsigned int ajunge la 4.294.967.295.</li>
+<li><b>Depășirea</b> unui int cu semn e comportament nedefinit. De exemplu, 50.000 · 50.000 = 2,5 miliarde nu încape în int, așa că treci la long long înainte de înmulțire.</li>
+<li><b>Împărțirea între int-uri taie zecimalele:</b> 7 / 2 = 3, iar 7 % 2 = 1 (restul). Ca să obții 3,5, unul din numere trebuie să fie real înainte de împărțire.</li>
+<li><b>La numere negative:</b> C++ taie spre zero, deci −7 / 2 = −3 și −7 % 2 = −1. Python rotunjește în jos, deci −7 // 2 = −4 și −7 % 2 = 1.</li>
+<li><b>Numerele reale (double) nu sunt exacte:</b> 0,1 + 0,2 dă 0,30000000000000004. Le compari cu o toleranță, nu cu egal.</li>
+<li><b>Complement față de 2:</b> un număr negativ se scrie inversând biții și adunând 1. De aici, inversarea tuturor biților lui x dă −x − 1, deci la 5 dă −6.</li>
+<li><b>Caracterele sunt numere:</b> 'a' are codul ASCII 97, iar '0' are 48. Cifra dintr-un caracter e caracterul minus '0'.</li>
+<li><b>i++ și ++i:</b> i++ dă valoarea veche, apoi crește; ++i crește întâi, apoi dă valoarea nouă.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>integer division</i> <i>remainder / modulo</i> <i>overflow</i> <i>floating point</i> <i>two's complement</i> <i>ASCII</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Cât dă 7 / 2 între int-uri și cum obții 3,5?</summary><div class="qa-a">3. Pentru 3,5 faci unul din numere real înainte de împărțire (7.0 / 2). Dacă înmulțești cu 1.0 după împărțire, e prea târziu: rezultatul rămâne 3.</div></details>
+<details class="qa"><summary>Cât e −7 % 2 în C++ și cât în Python?</summary><div class="qa-a">În C++ e −1, în Python e 1. De aceea testul de imparitate e „restul la 2 e diferit de 0”, nu „restul e 1”.</div></details>
+<details class="qa"><summary>De ce 0,1 + 0,2 nu e exact 0,3?</summary><div class="qa-a">0,1 nu se poate scrie exact în baza 2, la fel cum 1/3 nu se poate scrie exact în baza 10.</div></details>
+<details class="qa"><summary>i = 5; a = i++; b = ++i. Cât sunt a, b și i?</summary><div class="qa-a">a = 5, pentru că i++ dă valoarea veche, iar i devine 6. Apoi ++i crește întâi, deci b = 7 și i = 7.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="6-programarea-orientata-pe-obiecte">6. Programarea orientată pe obiecte</h3>
+<div class="acc">
+<details class="fc lc" id="c-oop" data-t="Clase și obiecte"><summary>Clase, obiecte și cele 4 principii <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Grupezi datele și funcțiile care lucrează cu ele într-un singur tip: clasa.</p>
+<p class="vz"><b>Imaginează-ți:</b> clasa e planul unei case. Obiectele sunt casele construite după plan, fiecare cu culoarea ei.</p>
+<ul>
+<li><b>Clasă și obiect:</b> clasa e tipul, adică planul; obiectul e o instanță concretă. Constructorul inițializează obiectul, iar destructorul face curat la final.</li>
+<li><b>Încapsulare:</b> datele sunt private și se schimbă doar prin metode publice, ca obiectul să nu ajungă într-o stare greșită.</li>
+<li><b>Abstractizare:</b> arăți ce face obiectul și ascunzi cum face. Apeși frâna fără să știi cum merge sistemul hidraulic.</li>
+<li><b>Moștenire:</b> o clasă derivată preia datele și metodele clasei de bază. Câine și Pisică moștenesc Animal.</li>
+<li><b>Polimorfism:</b> același apel face lucruri diferite, după tipul real al obiectului. Același „scoate un sunet” latră la câine și miaună la pisică.</li>
+<li><b>public, private, protected:</b> public înseamnă că oricine are acces; private, doar clasa; protected, clasa și cele derivate din ea.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>class</i> <i>object / instance</i> <i>constructor</i> <i>encapsulation</i> <i>abstraction</i> <i>inheritance</i> <i>polymorphism</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Care e diferența dintre clasă și obiect?</summary><div class="qa-a">Clasa e descrierea, adică tipul; obiectul e o instanță concretă creată după ea. Dintr-o clasă poți crea oricâte obiecte.</div></details>
+<details class="qa"><summary>De ce faci datele private?</summary><div class="qa-a">Ca să poată fi schimbate doar prin metode care verifică regulile (încapsulare). De exemplu, soldul unui cont nu poate fi pus direct pe o valoare greșită.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-poly" data-t="Overloading și overriding"><summary>Overloading, overriding, clase abstracte <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Două feluri de a refolosi numele unei funcții, plus o clasă făcută doar ca model.</p>
+<p class="vz"><b>Imaginează-ți:</b> overloading e un singur buton „Print” care știe să tipărească și text, și imagini. Overriding e fiecare animal care își rescrie propriul sunet.</p>
+<ul>
+<li><b>Overloading (supraîncărcare):</b> mai multe funcții cu același nume și parametri diferiți. Compilatorul o alege după parametri, la compilare.</li>
+<li><b>Overriding (suprascriere):</b> clasa derivată rescrie o funcție virtuală din clasa de bază, cu aceiași parametri. Versiunea se alege la rulare, după tipul real al obiectului.</li>
+<li><b>virtual</b> îi spune lui C++ să aleagă funcția după tipul real al obiectului. Fără virtual, printr-un pointer la clasa de bază se apelează versiunea din bază.</li>
+<li><b>Clasa abstractă</b> are cel puțin o funcție virtuală pură, adică fără corp. Nu poate fi instanțiată, doar moștenită. Exemplu: Shape, cu aria, din care derivă Rectangle și Circle. Compilatorul refuză să creeze un Shape: eroarea spune „abstract class”.</li>
+<li>În Java, o <b>interfață</b> e un tip care are doar metode abstracte.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>overloading</i> <i>overriding</i> <i>virtual function</i> <i>abstract class</i> <i>pure virtual</i> <i>interface</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Poți crea un obiect dintr-o clasă abstractă?</summary><div class="qa-a">Nu. Poți doar să derivezi din ea și să creezi obiecte din clasele derivate care implementează funcțiile virtuale pure.</div></details>
+<details class="qa"><summary>Care dintre overloading și overriding se decide la rulare?</summary><div class="qa-a">Overriding, prin funcțiile virtuale. Overloading se decide la compilare, după parametri.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="7-limbaje-si-unelte">7. Limbaje și unelte</h3>
+<div class="acc">
+<details class="fc lc" id="c-lang" data-t="Limbajele"><summary>C, C++, Java, Python <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Ce îi deosebește și la ce e bun fiecare.</p>
+<ul>
+<li><b>C:</b> procedural, fără clase, foarte aproape de hardware. Se folosește la sisteme de operare și microcontrolere.</li>
+<li><b>C++:</b> C plus clase, referințe, supraîncărcare și biblioteca standard (STL). E rapid și se folosește la jocuri, în concursuri și la sisteme. Memoria o gestionezi tu.</li>
+<li><b>Java:</b> se compilează în bytecode și rulează în JVM, deci merge oriunde există JVM. Are garbage collector, nu are pointeri expliciți și totul e în clase.</li>
+<li><b>Python:</b> are tipare dinamică (tipul se află la rulare), indentarea face parte din sintaxă și are multe biblioteci. La bucle simple e mult mai lent decât C++.</li>
+<li><b>De ce Python în AI, deși e lent:</b> NumPy și PyTorch fac calculele grele în C, C++ și CUDA (pe placa video), iar Python doar le apelează. YOLOv8, pe care l-ai antrenat la Nexus, rulează pe PyTorch.</li>
+<li><b>„Cel mai rapid limbaj”:</b> cele compilate în cod mașină (C, C++, Rust). Dar un algoritm mai bun câștigă mai mult decât un limbaj mai rapid.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>procedural</i> <i>object-oriented</i> <i>statically / dynamically typed</i> <i>garbage collection</i> <i>JVM</i> <i>GPU / CUDA</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce înseamnă tipare statică și tipare dinamică?</summary><div class="qa-a">Statică (C++, Java): tipul fiecărei variabile e fixat și verificat la compilare. Dinamică (Python): tipul se află la rulare, iar o variabilă poate ține orice.</div></details>
+<details class="qa"><summary>De ce e Python folosit în AI, dacă e lent?</summary><div class="qa-a">Calculele grele rulează în biblioteci scrise în C, C++ și CUDA. Python e doar „lipiciul” dintre ele, ușor de scris și de citit.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-py" data-t="Python"><summary>Python pe scurt <span>din CV</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Ce e specific Python-ului, pe care îl ai în CV.</p>
+<ul>
+<li><b>Colecțiile:</b> list e o secvență care se poate modifica; tuple e la fel, dar nu se poate modifica; dict ține perechi cheie–valoare; set ține valori fără duplicate. dict și set sunt hash table-uri.</li>
+<li><b>Atribuirea nu copiază:</b> după b = a, ambele nume arată spre aceeași listă, deci o schimbare făcută prin b se vede și în a. Copia trebuie făcută explicit.</li>
+<li><b>List comprehension:</b> construiești o listă într-o singură expresie, cu filtru. De exemplu, pătratele numerelor impare dintr-o listă.</li>
+<li><b>Împărțirea:</b> / dă mereu un număr real, iar // împarte și rotunjește în jos.</li>
+<li><b>Sortarea:</b> sorted() întoarce o listă nouă, iar list.sort() sortează chiar lista.</li>
+<li>Indexul −1 e ultimul element.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>mutable</i> <i>immutable</i> <i>list comprehension</i> <i>dictionary</i> <i>reference</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>a = [1, 2]; b = a; adaugi 3 prin b. Ce e în a?</summary><div class="qa-a">[1, 2, 3], pentru că a și b sunt același obiect.</div></details>
+<details class="qa"><summary>Care e diferența dintre list și tuple?</summary><div class="qa-a">Lista se poate modifica după ce o creezi, tuplul nu (e imutabil). De aceea un tuplu poate fi cheie într-un dict, iar o listă nu.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-git" data-t="Git"><summary>Git și lucrul în echipă <span>din PS, paragraful 3</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Git ține istoria codului și îi lasă pe mai mulți să lucreze în paralel fără să-și strice munca unii altora.</p>
+<p class="vz"><b>Imaginează-ți:</b> un document cu istoricul versiunilor, plus câte o copie separată pentru fiecare om, pe care le combini la final.</p>
+<ul>
+<li><b>commit:</b> o versiune salvată, cu un mesaj. <b>branch:</b> o ramură separată, pe care lucrezi fără să atingi versiunea principală. <b>merge:</b> combini ramura înapoi.</li>
+<li><b>Conflict:</b> doi oameni au schimbat aceleași linii, iar Git nu știe pe care s-o păstreze, așa că te întreabă.</li>
+<li><b>Pull request:</b> ceri ca ramura ta să fie combinată, iar colegii o verifică întâi (code review).</li>
+<li><b class="t i">inferență</b> În PS scrii despre Aegis: „overlapping edits kept undoing our progress”. Ce ai făcut tu, review zilnic și un singur responsabil pe fiecare sarcină, e exact problema pe care o rezolvă ramurile și code review-ul. Poate veni „Did you use Git? What went wrong?”.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>version control</i> <i>commit</i> <i>branch</i> <i>merge conflict</i> <i>pull request</i> <i>code review</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce e un merge conflict și cum îl rezolvi?</summary><div class="qa-a">Două ramuri au schimbat diferit aceleași linii. Alegi tu ce rămâne, apoi faci commit cu rezultatul.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="c-test" data-t="Testare și depanare"><summary>Testare și depanare <span>legat de PS</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<p class="idea">Cum afli dacă programul e corect și, când nu e, unde greșește.</p>
+<p class="vz"><b>Imaginează-ți:</b> un detectiv care pornește de la efect, adică răspunsul greșit, și merge înapoi pas cu pas până la cauză. Exact ce descrii în PS, la paragraful 1.</p>
+<ul>
+<li>Reproduci eroarea, apoi micșorezi cazul până rămâne cel mai mic exemplu care greșește.</li>
+<li>Afișezi valori intermediare sau folosești un debugger: breakpoint, execuție pas cu pas, valorile variabilelor.</li>
+<li><b>Cazuri limită:</b> intrare goală, un singur element, toate elementele egale, numere negative, valori foarte mari.</li>
+<li><b>Testare cu brute-force:</b> generezi teste aleatoare și compari cu o soluție lentă, dar sigur corectă (stress testing).</li>
+<li><b>Unit test:</b> verifici automat o funcție mică pe intrări al căror rezultat îl știi.</li>
+</ul>
+<p class="kw"><b>În engleză:</b> <i>debugging</i> <i>breakpoint</i> <i>edge case</i> <i>unit test</i> <i>stress test</i> <i>reproduce the bug</i></p>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Programul greșește pe un test mare. Ce faci?</summary><div class="qa-a">Reproduci eroarea, apoi compari pe multe teste mici, generate aleator, cu o soluție brute-force. Te oprești la cel mai mic test care greșește și îl urmărești pas cu pas.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="probleme-clasice-in-cuvinte">Probleme clasice, în cuvinte</h3>
+<p>Dacă îți dau o problemă, contează să spui clar ideea. Fiecare card are ideea, un exemplu urmărit pas cu pas, complexitatea și capcana. Căutarea binară e la <a href="programare.html#c-search">Algoritmi</a>.</p>
+<div class="acc">
+<details class="fc lc" id="p-max" data-t="Maximul"><summary>„Find the largest element in an array.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> o singură parcurgere în care ții minte cel mai mare element văzut până acum. Pornești de la primul element; fiecare element mai mare devine noul maxim.</li>
+<li><b>Exemplu:</b> în 4 −2 9 7 9 1, maximul e 9 și apare prima dată pe poziția 2 (numărând de la 0).</li>
+<li><b>Cost:</b> O(n) timp, O(1) memorie.</li>
+<li><b>Capcana:</b> nu porni maximul de la 0, pentru că dacă toate numerele sunt negative ar ieși 0. Un tablou gol nu are maxim.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce pornești maximul de la primul element, nu de la 0?</summary><div class="qa-a">Dacă toate numerele sunt negative, 0 nu e în tablou, dar ar ieși ca răspuns.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-rev" data-t="Inversarea"><summary>„Reverse an array in place.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> doi indici, unul la început și unul la sfârșit. Interschimbi elementele și apropii indicii, până se întâlnesc.</li>
+<li><b>Exemplu:</b> în 1 2 3 4 5 schimbi 1 cu 5, apoi 2 cu 4, iar 3 rămâne pe loc. Rezultă 5 4 3 2 1.</li>
+<li><b>Cost:</b> n/2 interschimbări, adică O(n) timp și O(1) memorie. „In place” înseamnă fără un alt tablou.</li>
+<li><b>Capcana:</b> te oprești la mijloc. Dacă mergi până la capăt, fiecare pereche e schimbată de două ori și tabloul revine la cum era.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Ce se întâmplă dacă interschimbi pe tot tabloul, nu doar până la jumătate?</summary><div class="qa-a">Fiecare pereche e schimbată de două ori, deci tabloul rămâne neschimbat.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-dig" data-t="Cifrele unui număr"><summary>„Sum of digits, reverse a number, palindrome number.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> restul împărțirii la 10 e ultima cifră; câtul împărțirii la 10 o taie.
+<ul>
+<li><b>Suma cifrelor:</b> aduni ultima cifră și o tai, până numărul devine 0.</li>
+<li><b>Inversul:</b> invers = invers · 10 + ultima cifră.</li>
+<li><b>Palindrom:</b> numărul e egal cu inversul lui.</li>
+</ul></li>
+<li><b>Exemplu:</b> 12321 are suma cifrelor 9 și inversul 12321, deci e palindrom. Inversul lui 1230 e 321.</li>
+<li><b>Cost:</b> O(numărul de cifre), adică O(log n).</li>
+<li><b>Capcana:</b> zerourile de la final se pierd la inversare, iar numerele negative trebuie tratate separat.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Cum obții ultima cifră a unui număr și cum o tai?</summary><div class="qa-a">Ultima cifră e restul împărțirii la 10. O tai împărțind numărul (întreg) la 10.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-prime" data-t="Numere prime"><summary>„Check if a number is prime.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> încerci divizorii de la 2 până la √n. Dacă niciunul nu-l divide, numărul e prim. Condiția o scrii d · d ≤ n, ca să nu ai nevoie de radical.</li>
+<li><b>De ce √n:</b> divizorii vin în perechi (d și n / d), iar din fiecare pereche unul e ≤ √n.</li>
+<li><b>Exemplu:</b> din 1 2 9 13 25 29 97 100, prime sunt 2, 13, 29 și 97.</li>
+<li><b>Cost:</b> O(√n) pentru un număr. Pentru toate numerele până la N folosești ciurul lui Eratostene (sieve of Eratosthenes), O(N log log N).</li>
+<li><b>Capcana:</b> 0 și 1 nu sunt prime, iar 2 e singurul număr prim par.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce te oprești la √n când verifici dacă n e prim?</summary><div class="qa-a">Dacă n = a · b și ambii factori ar fi mai mari decât √n, produsul ar fi mai mare decât n. Deci cel puțin un divizor e ≤ √n.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-gcd" data-t="Cmmdc și cmmmc"><summary>„Find the GCD and LCM of two numbers.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea (algoritmul lui Euclid):</b> cmmdc(a, b) = cmmdc(b, a % b). Te oprești când al doilea număr e 0.</li>
+<li><b>Exemplu:</b> (84, 36) → (36, 12) → (12, 0), deci cmmdc = 12. Cmmmc = 84 / 12 · 36 = 252.</li>
+<li><b>Cost:</b> O(log min(a, b)).</li>
+<li><b>Capcana:</b> la cmmmc împarți întâi și abia apoi înmulțești, ca să nu depășești int-ul.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Cum calculezi cmmmc din cmmdc?</summary><div class="qa-a">a · b / cmmdc. Faci calculul în ordinea a / cmmdc · b, ca produsul să nu depășească.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-fib" data-t="Fibonacci"><summary>„Write Fibonacci. Iterative or recursive?”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> fiecare termen e suma celor doi dinainte: 0, 1, 1, 2, 3, 5, 8…</li>
+<li><b>Iterativ:</b> ții minte doar ultimii doi termeni și avansezi. O(n) timp, O(1) memorie.</li>
+<li><b>Recursiv direct:</b> fib(30) face 2.692.537 de apeluri, pentru că recalculează aceleași valori. Numărul de apeluri crește exponențial.</li>
+<li><b>Cu memorare</b> (dynamic programming): O(n).</li>
+<li><b>Capcana:</b> fib(50) = 12.586.269.025 nu încape în int, deci îți trebuie long long.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Cum faci rapidă varianta recursivă a lui Fibonacci?</summary><div class="qa-a">Cu memorare: păstrezi fiecare fib(k) calculat într-un tablou și nu-l mai recalculezi.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-bubble" data-t="Bubble sort"><summary>„Implement bubble sort.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> parcurgi tabloul și schimbi vecinii aflați în ordine greșită. După fiecare trecere, cel mai mare element rămas ajunge la final.</li>
+<li><b>Exemplu:</b> 5 1 4 2 8 0 devine, după prima trecere, 1 4 2 5 0 8.</li>
+<li><b>Cost:</b> te oprești când o trecere nu mai schimbă nimic, deci e O(n) pe un tablou deja sortat și O(n²) în rest.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce e bubble sort O(n) pe un tablou deja sortat?</summary><div class="qa-a">Prima trecere nu face nicio interschimbare, deci algoritmul se oprește după n − 1 comparații.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-odd" data-t="Cifra zecilor impară"><summary>„Count the odd numbers whose tens digit is also odd.” <span>raportat în HK</span><svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> la fiecare număr verifici două lucruri. Numărul e impar dacă restul la 2 nu e 0. Cifra zecilor o afli împărțind la 10 și luând restul la 10; și ea trebuie să fie impară.</li>
+<li><b>Exemplu:</b> 135 da (cifra zecilor e 3), 57 da, 7 nu (cifra zecilor e 0), 210 nu (e par), −35 da.</li>
+<li><b>Cost:</b> O(n).</li>
+<li><b>Capcana:</b> în C++, −35 % 2 dă −1, nu 1. Testul „restul e 1” pierde numerele negative; „restul e diferit de 0” le prinde.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Cum afli cifra zecilor unui număr?</summary><div class="qa-a">Împarți la 10, ca să tai unitățile, și iei restul la 10.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-fizz" data-t="FizzBuzz"><summary>„FizzBuzz.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Cerința:</b> pentru numerele de la 1 la n afișezi Fizz la multiplii de 3, Buzz la multiplii de 5, FizzBuzz la multiplii amândurora (adică de 15) și numărul în rest.</li>
+<li><b>Capcana:</b> verifici întâi 15. Dacă verifici întâi 3, la 15 afișezi doar Fizz.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>De ce testul pentru 15 trebuie să fie primul?</summary><div class="qa-a">15 e și multiplu de 3. Dacă testul pentru 3 vine primul, programul se oprește acolo și afișează Fizz.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-pal" data-t="Palindrom"><summary>„Check if a word is a palindrome.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Ideea:</b> compari primul caracter cu ultimul, al doilea cu penultimul și tot așa până la mijloc. La prima pereche diferită, cuvântul nu e palindrom.</li>
+<li><b>Exemplu:</b> „level” și „abba” sunt palindroame, „coral” nu.</li>
+<li><b>Cost:</b> O(n).</li>
+<li><b>Capcana:</b> dacă te întreabă de propoziții, trebuie să ignori majusculele și spațiile (de ex. „Never odd or even”).</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Câte comparații faci pentru un cuvânt de lungime n?</summary><div class="qa-a">Cel mult n/2.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+
+<details class="fc lc" id="p-freq" data-t="Frecvențe și duplicate"><summary>„Find the most frequent element. Find the duplicates.”<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<ul>
+<li><b>Valori mici</b> (de ex. 0–1000): un vector de frecvență, în care crești contorul fiecărei valori. Costă O(n + k), unde k e mărimea intervalului.</li>
+<li><b>Valori mari:</b> sortezi și numeri grupurile de elemente egale aflate unul lângă altul, în O(n log n). Sau folosești un dicționar, O(n) în medie.</li>
+<li>Varianta naivă, în care compari fiecare element cu fiecare, e O(n²).</li>
+<li><b>Exemplu:</b> în 3 7 3 1 7 3 9 0 7, atât 3, cât și 7 apar de câte 3 ori; ele sunt și duplicatele.</li>
+</ul>
+<div class="self"><p class="sh">Verifică-te</p>
+<details class="qa"><summary>Valorile ajung până la un miliard. Mai merge vectorul de frecvență?</summary><div class="qa-a">Nu, ar trebui un tablou cu un miliard de poziții. Sortezi sau folosești un dicționar.</div></details>
+</div>
+<button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
+</div></details>
+</div>
+
+<h3 id="recapitulare">Recapitulare</h3>
+<p>Toate întrebările „Verifică-te” din carduri, una câte una. Răspunde cu voce tare, deschide răspunsul și notează cum ți-a ieșit; notele rămân salvate în browser.</p>
+<div class="qcard" id="recap" role="region" aria-label="Recapitulare">
+<div class="qbody">
+<div class="qhead"><span id="kn">Se încarcă…</span><div class="badges"><span class="badge acc" id="kc"></span></div></div>
+<p class="qt" id="kq">Întrebările se încarcă din carduri.</p>
+<div class="hints" id="ka" hidden></div>
+<div class="qact" style="margin-top:16px"><button class="btn pri" type="button" id="kshow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg><span>Arată răspunsul</span></button><a class="btn" id="kgo" href="programare.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg>Cardul întreg</a></div>
+</div>
+<div class="qfoot">
+<div class="seg" role="group" aria-label="Cum ți-a ieșit"><button type="button" id="rwk" aria-pressed="false">Mai repet</button><button type="button" id="rok" aria-pressed="false">O știu</button></div>
+<div class="qnav"><button class="btn icon" type="button" id="kprev" aria-label="Întrebarea anterioară"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><button class="btn" type="button" id="krand"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h4v4"/><path d="M4 20 20 4"/><path d="M20 16v4h-4"/><path d="m15 15 5 5"/><path d="M4 4l5 5"/></svg>Aleatoriu</button><button class="btn pri" type="button" id="knext">Următoarea<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+</div>
+</div>
+<div class="kbar"><label for="kflt">Arată <select id="kflt"><option value="all">toate</option><option value="work">doar de repetat</option><option value="new">doar neîncercate</option></select></label><span id="kst" class="small mut"></span><button class="btn ghost" type="button" id="kreset">Șterge notele</button></div>
+
+<h3 id="cum-vorbesti-despre-cod">Cum vorbești despre cod</h3>
+<p>Dacă îți dau o problemă, pașii sunt:</p>
 <ol>
 <li>Spui cerința cu cuvintele tale și întrebi ce nu e clar: ce primești, ce returnezi, cât de mare e n, dacă pot fi numere negative.</li>
 <li>Dai un exemplu mic și rezultatul lui.</li>
-<li>Spui ideea și complexitatea înainte de cod: „one pass, O(n)”.</li>
-<li>Scrii și vorbești în timp ce scrii.</li>
+<li>Spui ideea și complexitatea înainte de detalii, de ex. „one pass, O(n)”.</li>
+<li>Descrii pașii în ordine sau îi scrii, vorbind în timp ce scrii.</li>
 <li>Verifici pe exemplu și pe cazurile limită: tablou gol, un singur element, toate egale, numere negative, depășire de int.</li>
 </ol>
 <p><b class="t i">inferență</b> Pe Teams, cel mai probabil îți cer să explici oral sau să scrii în chat; nu ai nevoie de un IDE deschis.</p>
-<p><b>Cum spui în engleză</b> ce știi din pbinfo:</p>
+<p><b>Cum spui în engleză</b> ce știi de pe pbinfo:</p>
 <div class="tw"><table>
 <thead><tr><th>Cum îi zici tu</th><th>În engleză</th></tr></thead>
 <tbody>
-<tr><td>vector, tablou (<code>int v[100]</code>)</td><td>array</td></tr>
+<tr><td>vector, tablou</td><td>array</td></tr>
 <tr><td>șir de caractere</td><td>string (în C++: char array)</td></tr>
 <tr><td>subprogram, parametru, returnează</td><td>function, parameter, returns</td></tr>
 <tr><td>transmitere prin valoare / prin referință</td><td>pass by value / by reference</td></tr>
@@ -78,6 +690,7 @@
 <tr><td>recursivitate, condiția de oprire</td><td>recursion, base case</td></tr>
 <tr><td>vector de frecvență</td><td>frequency array, counting array</td></tr>
 <tr><td>matrice</td><td>2D array, matrix</td></tr>
+<tr><td>divide et impera, programare dinamică</td><td>divide and conquer, dynamic programming</td></tr>
 <tr><td>caz limită, depășire</td><td>edge case, overflow</td></tr>
 </tbody>
 </table></div>
@@ -85,800 +698,22 @@
 <h3 id="experienta-ta-de-programare">Experiența ta de programare</h3>
 <p>Pentru „Tell us about your programming experience” și „What did you learn in C++?”. Lista completă de tehnologii e la <a href="tehnic.html">Tehnic</a>.</p>
 <ul>
-<li><b class="t f">fapt</b> În CV ai scris „Relevant coursework: Algorithms &amp; DS, OOP”. Deci pot continua cu „which data structures do you know?” sau „what is OOP?”; ambele sunt mai jos.</li>
-<li><b class="t f">fapt</b> În formular scrie Mate-Info, intensiv informatică, cu 7 ore de informatică pe săptămână în clasa a XII-a. Diriginta, care ți-a scris recomandarea, îți predă informatică din clasa a IX-a.</li>
-<li><b class="t f">fapt</b> În CV: C++, Python, Dart, TypeScript, GDScript. Din proiecte: YOLOv8 antrenat la Nexus, Flutter (Dart) și Firebase la Aegis, Wrongbook (aplicație web full-stack, făcută singur) cu verificatorul SymPy în Python.</li>
-<li>Ce mi-ai spus că ai făcut în C++ la școală și pe pbinfo: tablouri, șiruri de caractere cu <code>&lt;cstring&gt;</code>, <code>sort</code>, <code>struct</code>, pointeri, fișiere. Alocarea dinamică, listele, stiva, coada și OOP le-ai recapitulat din lecțiile pbinfo.</li>
-<li><b class="t">doar tu</b> Un lucru concret făcut în C++: o problemă care ți-a plăcut sau un program al tău. E primul lucru pe care îl cer după „what did you learn”.</li>
-</ul>
-
-<h3 id="concepte">Concepte</h3>
-<div class="acc-top"><button class="btn" type="button" id="openall"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg><span>Deschide tot</span></button></div>
-<div class="acc">
-<details class="fc"><summary>Big O și complexitatea <span>„What is Big O?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
+<li><b class="t f">fapt</b> În CV ai scris „Relevant coursework: Algorithms &amp; DS, OOP”. Deci pot continua cu „which data structures do you know?” sau „what is OOP?”: modulele 3 și 6 de mai sus.</li>
+<li><b class="t f">fapt</b> În formular: Mate-Info, intensiv informatică, cu 7 ore de informatică pe săptămână în clasa a XII-a. Diriginta, care ți-a scris recomandarea, îți predă informatică din clasa a IX-a.</li>
+<li><b class="t f">fapt</b> În CV: C++, Python, Dart, TypeScript, GDScript. Pe proiecte:
 <ul>
-<li>Big O spune cum crește timpul (sau memoria) când crește n, în cel mai rău caz, fără constante.</li>
-<li><b>O(1)</b> acces la <code>v[i]</code> · <b>O(log n)</b> căutare binară · <b>O(n)</b> o parcurgere, de exemplu maximul · <b>O(n log n)</b> <code>sort</code>, merge sort · <b>O(n²)</b> două <code>for</code>-uri imbricate, bubble sort · <b>exponențial</b> Fibonacci recursiv fără memorare.</li>
-<li>„In place” sau O(1) extra space: nu folosești alt tablou.</li>
-<li>Regula din concursuri: un program C++ face în jur de 10⁸ operații simple pe secundă. E o aproximare.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Sortările <span>„Which sorting algorithms do you know?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="tw"><table>
-<thead><tr><th>Algoritm</th><th>Cel mai bun</th><th>Mediu</th><th>Cel mai rău</th><th>Memorie extra</th><th>Stabil</th></tr></thead>
-<tbody>
-<tr><td>Bubble sort (cu oprire)</td><td>O(n)</td><td>O(n²)</td><td>O(n²)</td><td>O(1)</td><td>da</td></tr>
-<tr><td>Selection sort</td><td>O(n²)</td><td>O(n²)</td><td>O(n²)</td><td>O(1)</td><td>nu</td></tr>
-<tr><td>Insertion sort</td><td>O(n)</td><td>O(n²)</td><td>O(n²)</td><td>O(1)</td><td>da</td></tr>
-<tr><td>Merge sort</td><td>O(n log n)</td><td>O(n log n)</td><td>O(n log n)</td><td>O(n)</td><td>da</td></tr>
-<tr><td>Quick sort</td><td>O(n log n)</td><td>O(n log n)</td><td>O(n²)</td><td>O(log n) stivă</td><td>nu</td></tr>
-</tbody>
-</table></div>
-<ul>
-<li><b>Stabil:</b> elementele egale își păstrează ordinea dintre ele.</li>
-<li>Quick sort ajunge la O(n²) când pivotul e mereu cel mai mic sau cel mai mare, de exemplu pe un tablou deja sortat cu primul element ca pivot.</li>
-<li><code>sort</code> din <code>&lt;algorithm&gt;</code> e O(n log n). În Python, <code>sorted()</code> e O(n log n) și stabil.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Căutarea binară <span>„Why is binary search O(log n)?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li>Merge doar pe un tablou <b>sortat</b>. Compari cu elementul din mijloc și arunci jumătatea în care sigur nu e.</li>
-<li>La fiecare pas rămâne jumătate, deci pașii sunt log₂ n. Pentru 1.000.000 de elemente, cel mult 20 de pași (2²⁰ = 1.048.576).</li>
-<li><code>mid = left + (right - left) / 2</code> evită depășirea de int pe care o poate da <code>(left + right) / 2</code> la tablouri foarte mari.</li>
-<li>Codul e mai jos, la Programe scurte.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Recursivitatea <span>„What is recursion? Drawbacks?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li>O funcție care se apelează pe ea însăși, cu o <b>condiție de oprire</b> (base case). Fiecare apel ocupă loc pe stiva de apeluri (call stack); prea multe apeluri = <b>stack overflow</b>.</li>
-<li>Fibonacci recursiv recalculează aceleași valori: <code>fib(30)</code> face 2.692.537 de apeluri (programul Fibonacci de mai jos le numără). Varianta iterativă face 30 de pași.</li>
-<li><b>Memoization:</b> păstrezi rezultatele deja calculate într-un tablou, iar Fibonacci devine O(n).</li>
-<li>Orice recursie se poate scrie iterativ, la nevoie cu o stivă proprie.</li>
-</ul>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-long long factorial(int n)
-{
-    if (n &lt;= 1)
-        return 1;
-    return n * factorial(n - 1);
-}
-
-int main()
-{
-    cout &lt;&lt; factorial(5) &lt;&lt; &#x27; &#x27; &lt;&lt; factorial(20) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>120 2432902008176640000</pre></div></div>
-<p class="small mut">20! încă încape în <code>long long</code>; 21! nu mai încape.</p>
-</div></details>
-<details class="fc"><summary>Stiva și coada <span>„Stack vs queue?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><b>Stivă (stack), LIFO:</b> ultimul intrat iese primul. Operații: push, pop, top, toate O(1). Exemple: undo, butonul Back din browser, stiva de apeluri, verificarea parantezelor.</li>
-<li><b>Coadă (queue), FIFO:</b> primul intrat iese primul. Operații: push la sfârșit, pop din față, O(1). Exemple: coada la imprimantă, BFS, cereri servite în ordinea sosirii.</li>
-<li>Amândouă se fac cu un tablou și unul sau doi indici, cum le-ai făcut la școală:</li>
-</ul>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int st[100], top = 0;
-int q[100], first = 0, last = 0;
-
-int main()
-{
-    for (int x = 1; x &lt;= 3; x++)
-    {
-        st[top++] = x;
-        q[last++] = x;
-    }
-    cout &lt;&lt; &quot;stack:&quot;;
-    while (top &gt; 0)
-        cout &lt;&lt; &#x27; &#x27; &lt;&lt; st[--top];
-    cout &lt;&lt; &quot;\nqueue:&quot;;
-    while (first &lt; last)
-        cout &lt;&lt; &#x27; &#x27; &lt;&lt; q[first++];
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>stack: 3 2 1
-queue: 1 2 3</pre></div></div>
-</div></details>
-<details class="fc"><summary>Hash table <span>„How does a dictionary work?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li>O <b>funcție hash</b> transformă cheia într-un indice din tablou, unde stă valoarea.</li>
-<li>Două chei cu același indice = <b>coliziune</b>. Se rezolvă cu o listă în fiecare căsuță (chaining) sau căutând altă căsuță liberă (open addressing).</li>
-<li>Căutarea și inserarea sunt O(1) în medie și O(n) în cel mai rău caz, când multe chei cad în aceeași căsuță.</li>
-<li>În Python: <code>dict</code> și <code>set</code>. În C++: <code>unordered_map</code> (n-ai lucrat cu el, dar e bine să știi numele).</li>
-<li>Vectorul de frecvență e cazul cel mai simplu: cheia e chiar indicele.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Arbori și grafuri <span>„Binary tree? Shortest path?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><b>Arbore binar:</b> fiecare nod are cel mult doi copii.</li>
-<li><b>Arbore binar de căutare (BST):</b> în stânga valori mai mici, în dreapta mai mari. Căutarea costă cât înălțimea: O(log n) dacă e echilibrat, O(n) dacă degenerează într-o listă. Parcurgerea în inordine dă valorile sortate.</li>
-<li><b>Graf:</b> noduri și muchii. <b>BFS</b> (cu coadă) găsește drumul cel mai scurt când muchiile n-au costuri. <b>Dijkstra</b> îl găsește când costurile sunt pozitive. <b>DFS</b> (recursiv sau cu stivă) e bun pentru componente conexe.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Pointeri și memorie <span>„What is a pointer? Why dynamic allocation?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><b>Pointer:</b> o variabilă care ține o adresă. <code>&amp;x</code> e adresa lui x; <code>*p</code> e valoarea de la adresa din p.</li>
-<li><b>Referință:</b> alt nume pentru aceeași variabilă.</li>
-<li><b>Stiva</b> ține variabilele locale, eliberate singure la ieșirea din funcție. <b>Heap-ul</b> ține ce aloci cu <code>new</code>; stă până la <code>delete</code>, iar mărimea o afli abia la rulare. Dacă uiți <code>delete</code> ai un <b>memory leak</b>.</li>
-<li>Dereferențierea unui <code>nullptr</code> e comportament nedefinit; de obicei programul se oprește cu segmentation fault.</li>
-<li>O variabilă locală <code>static</code> stă în zona statică și își păstrează valoarea între apeluri (vezi „Ce afișează?”).</li>
-</ul>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int main()
-{
-    int x = 10;
-    int *p = &amp;x;
-    *p = 20;
-    cout &lt;&lt; x &lt;&lt; &#x27;\n&#x27;;
-    int &amp;r = x;
-    r = 30;
-    cout &lt;&lt; x &lt;&lt; &#x27;\n&#x27;;
-    int n = 5;
-    int *a = new int[n];
-    for (int i = 0; i &lt; n; i++)
-        a[i] = i * i;
-    cout &lt;&lt; a[4] &lt;&lt; &#x27;\n&#x27;;
-    delete[] a;
-    cout &lt;&lt; sizeof(int) &lt;&lt; &#x27; &#x27; &lt;&lt; sizeof(long long) &lt;&lt; &#x27; &#x27; &lt;&lt; sizeof(p) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>20
-30
-16
-4 8 8</pre></div></div>
-<p class="small mut">Ultima linie: <code>int</code> are 4 octeți, <code>long long</code> 8, iar un pointer are 8 pe un sistem de 64 de biți.</p>
-</div></details>
-<details class="fc"><summary>Tipuri și numere <span>„int, long long, double”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><code>int</code> pe 32 de biți: de la −2.147.483.648 la 2.147.483.647. <code>long long</code> pe 64 de biți: până la aproximativ 9,22·10¹⁸.</li>
-<li><code>unsigned int</code>: doar valori ≥ 0, până la 4.294.967.295.</li>
-<li>Depășirea unui <code>int</code> cu semn e comportament nedefinit (de obicei iese un număr negativ). Soluția: <code>(long long)x * x</code>, ca în „Ce afișează?”.</li>
-<li><code>double</code> nu ține exact 0,1, deci <code>0.1 + 0.2</code> nu e exact 0,3. Numerele reale le compari cu o toleranță.</li>
-<li><code>5 / 2</code> între int-uri dă 2. Pentru 2,5: <code>5.0 / 2</code> sau <code>(double)5 / 2</code>.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Programarea orientată pe obiecte <span>„What is OOP? Overloading vs overriding?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><b>Clasa</b> e tipul, adică planul. <b>Obiectul</b> e o instanță a clasei.</li>
-<li><b>Cele patru principii:</b>
-<ul>
-<li><b>încapsulare:</b> date <code>private</code>, metode <code>public</code>;</li>
-<li><b>abstractizare:</b> arăți ce face obiectul, nu cum;</li>
-<li><b>moștenire:</b> o clasă derivată preia ce are clasa de bază;</li>
-<li><b>polimorfism:</b> același apel face lucruri diferite după tipul real al obiectului.</li>
+<li>la Nexus ai antrenat YOLOv8;</li>
+<li>la Aegis ați folosit Flutter (Dart) și Firebase;</li>
+<li>Wrongbook e o aplicație web full-stack făcută de tine singur, cu un verificator SymPy scris în Python.</li>
 </ul></li>
-<li><b>Overloading:</b> același nume, alți parametri; se alege la compilare (<code>maxOf</code> mai jos). <b>Overriding:</b> clasa derivată rescrie o funcție <code>virtual</code>; se alege la rulare (<code>area</code> mai jos).</li>
-<li><b>Clasa abstractă</b> are cel puțin o funcție virtuală pură (<code>= 0</code>) și nu poate fi instanțiată: <code>Shape s;</code> nu compilează („variable type 'Shape' is an abstract class”).</li>
-<li><code>public</code>, <code>private</code>, <code>protected</code>: cine are acces. Constructorul inițializează obiectul, destructorul îl curăță.</li>
+<li><b>Ce mi-ai spus că ai făcut în C++ la școală și pe pbinfo:</b> tablouri, șiruri de caractere, sortare, structuri, pointeri și fișiere. Alocarea dinamică, listele, stiva, coada și OOP le-ai recapitulat din lecțiile pbinfo.</li>
+<li><b class="t">doar tu</b> Un lucru concret făcut în C++: o problemă care ți-a plăcut sau un program al tău. Asta vine de obicei imediat după „what did you learn”.</li>
 </ul>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-class Shape
-{
-public:
-    virtual double area() = 0;
-    virtual const char *name() = 0;
-    virtual ~Shape() {}
-};
-
-class Rectangle : public Shape
-{
-private:
-    double w, h;
-public:
-    Rectangle(double w0, double h0)
-    {
-        w = w0;
-        h = h0;
-    }
-    double area() { return w * h; }
-    const char *name() { return &quot;Rectangle&quot;; }
-};
-
-class Circle : public Shape
-{
-private:
-    double r;
-public:
-    Circle(double r0) { r = r0; }
-    double area() { return 3.14159 * r * r; }
-    const char *name() { return &quot;Circle&quot;; }
-};
-
-int maxOf(int a, int b) { return a &gt; b ? a : b; }
-int maxOf(int a, int b, int c) { return maxOf(maxOf(a, b), c); }
-
-int main()
-{
-    Shape *s[2];
-    s[0] = new Rectangle(3, 4);
-    s[1] = new Circle(1);
-    for (int i = 0; i &lt; 2; i++)
-        cout &lt;&lt; s[i]-&gt;name() &lt;&lt; &#x27; &#x27; &lt;&lt; s[i]-&gt;area() &lt;&lt; &#x27;\n&#x27;;
-    for (int i = 0; i &lt; 2; i++)
-        delete s[i];
-    cout &lt;&lt; maxOf(4, 9) &lt;&lt; &#x27; &#x27; &lt;&lt; maxOf(4, 9, 6) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>Rectangle 12
-Circle 3.14159
-9 9</pre></div></div>
-</div></details>
-<details class="fc"><summary>Limbajele <span>„C++ vs Python? C++ vs Java?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><b>C vs C++:</b> C e procedural. C++ adaugă clase, referințe, supraîncărcare și biblioteca standard (STL).</li>
-<li><b>Java:</b> se compilează în bytecode, pe care îl rulează mașina virtuală (JVM). Are garbage collector și nu are pointeri expliciți; totul e în clase.</li>
-<li><b>Python:</b> CPython compilează în bytecode și îl interpretează. Tiparea e dinamică, iar indentarea face parte din sintaxă. La bucle simple e mult mai lent decât C++.</li>
-<li><b>De ce Python în AI, deși e lent:</b> bibliotecile (NumPy, PyTorch) fac calculele grele în C, C++ și CUDA, iar Python doar le apelează. Exemplul tău: YOLOv8, pe care l-ai antrenat la Nexus, rulează pe PyTorch.</li>
-<li><b>Cel mai rapid:</b> limbajele compilate direct în cod mașină (C, C++, Rust). Dar algoritmul contează mai mult decât limbajul.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Python pe scurt <span>din CV</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li><code>list</code> se poate modifica, <code>tuple</code> nu. <code>dict</code> ține perechi cheie–valoare, <code>set</code> ține valori fără duplicate; amândouă sunt hash table-uri.</li>
-<li>List comprehension: <code>[x * x for x in nums if x % 2 == 1]</code>.</li>
-<li><code>b = a</code> nu copiază lista: amândouă numele arată spre același obiect. Copia e <code>a.copy()</code> sau <code>a[:]</code>.</li>
-<li><code>/</code> dă mereu float; <code>//</code> împarte și rotunjește în jos; <code>a[-1]</code> e ultimul element.</li>
-</ul>
-</div></details>
-<details class="fc"><summary>Testare și depanare <span>„How do you test or debug your code?”</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<ul>
-<li>Reproduci eroarea, apoi micșorezi cazul până rămâne cel mai mic exemplu care greșește.</li>
-<li>Afișezi valori intermediare sau folosești un debugger (breakpoint, pas cu pas).</li>
-<li>Verifici cazurile limită și compari cu o soluție brute-force pe teste generate aleator.</li>
-<li><b class="t i">inferență</b> PS-ul tău e exact despre asta: o eroare urmărită înapoi prin sistem, de la detector până la cablu. Vezi <a href="statement.html">Personal statement</a>, paragraful 1.</li>
-</ul>
-</div></details>
-</div>
-
-<h3 id="programe-scurte">Programe scurte</h3>
-<p>Fiecare card are întrebarea în engleză, ideea, codul în stilul tău de pe pbinfo, ce afișează, complexitatea și cazurile limită.</p>
-<div class="acc">
-<details class="fc"><summary>„Find the largest element in an array.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> o singură parcurgere, ții minte cel mai mare de până acum. O(n) timp, O(1) memorie.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int findMax(int v[], int n, int &amp;pos)
-{
-    int best = v[0];
-    pos = 0;
-    for (int i = 1; i &lt; n; i++)
-        if (v[i] &gt; best)
-        {
-            best = v[i];
-            pos = i;
-        }
-    return best;
-}
-
-int main()
-{
-    int n, v[1000], pos;
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-        cin &gt;&gt; v[i];
-    int m = findMax(v, n, pos);
-    cout &lt;&lt; m &lt;&lt; &quot; at index &quot; &lt;&lt; pos &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>6
-4 -2 9 7 9 1</pre></div><div><small>Afișează</small><pre>9 at index 2</pre></div></div>
-<p class="small"><b>Cazuri limită:</b> tablou gol (n = 0). Cu <code>&gt;</code> păstrezi prima poziție a maximului, cu <code>&gt;=</code> pe ultima. În Python: <code>max(v)</code>.</p>
-</div></details>
-<details class="fc"><summary>„Reverse an array in place.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> doi indici, unul de la capăt și unul de la coadă; interschimbi și te apropii. n/2 interschimbări, O(n) timp, O(1) memorie.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-void reverseArray(int v[], int n)
-{
-    int i = 0, j = n - 1;
-    while (i &lt; j)
-    {
-        int t = v[i];
-        v[i] = v[j];
-        v[j] = t;
-        i++;
-        j--;
-    }
-}
-
-int main()
-{
-    int n, v[1000];
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-        cin &gt;&gt; v[i];
-    reverseArray(v, n);
-    for (int i = 0; i &lt; n; i++)
-        cout &lt;&lt; v[i] &lt;&lt; &#x27; &#x27;;
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>5
-1 2 3 4 5</pre></div><div><small>Afișează</small><pre>5 4 3 2 1</pre></div></div>
-<p class="small">În Python: <code>v.reverse()</code> întoarce lista pe loc, <code>v[::-1]</code> face o copie întoarsă.</p>
-</div></details>
-<details class="fc"><summary>„Sum of digits, reverse a number, is it a palindrome?”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> <code>n % 10</code> e ultima cifră, <code>n / 10</code> o taie. O(numărul de cifre) = O(log n).</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int digitSum(int n)
-{
-    int s = 0;
-    while (n &gt; 0)
-    {
-        s += n % 10;
-        n /= 10;
-    }
-    return s;
-}
-
-int reverseNumber(int n)
-{
-    int r = 0;
-    while (n &gt; 0)
-    {
-        r = r * 10 + n % 10;
-        n /= 10;
-    }
-    return r;
-}
-
-bool isPalindrome(int n)
-{
-    return n == reverseNumber(n);
-}
-
-int main()
-{
-    int a[3] = {12321, 1230, 7};
-    for (int i = 0; i &lt; 3; i++)
-        cout &lt;&lt; a[i] &lt;&lt; &quot;: sum &quot; &lt;&lt; digitSum(a[i]) &lt;&lt; &quot;, reversed &quot; &lt;&lt; reverseNumber(a[i])
-             &lt;&lt; &quot;, palindrome &quot; &lt;&lt; (isPalindrome(a[i]) ? &quot;yes&quot; : &quot;no&quot;) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>12321: sum 9, reversed 12321, palindrome yes
-1230: sum 6, reversed 321, palindrome no
-7: sum 7, reversed 7, palindrome yes</pre></div></div>
-<p class="small"><b>Cazuri limită:</b> 1230 întors dă 321 (zeroul se pierde). Pentru numere negative bucla nu face nimic, deci lucrezi cu valoarea absolută, calculată de mână.</p>
-</div></details>
-<details class="fc"><summary>„Check if a number is prime. Print the primes in an array.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> încerci divizorii până la √n, scris <code>d * d &lt;= n</code> ca să nu ai nevoie de <code>sqrt</code>. O(√n) pentru un număr.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-bool isPrime(int n)
-{
-    if (n &lt; 2)
-        return false;
-    for (int d = 2; d * d &lt;= n; d++)
-        if (n % d == 0)
-            return false;
-    return true;
-}
-
-int main()
-{
-    int n, x;
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-    {
-        cin &gt;&gt; x;
-        if (isPrime(x))
-            cout &lt;&lt; x &lt;&lt; &#x27; &#x27;;
-    }
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>8
-1 2 9 13 25 29 97 100</pre></div><div><small>Afișează</small><pre>2 13 29 97</pre></div></div>
-<p class="small"><b>Cazuri limită:</b> 0 și 1 nu sunt prime; 2 e singurul prim par. Pentru toate numerele până la N folosești ciurul lui Eratostene (sieve of Eratosthenes), O(N log log N).</p>
-</div></details>
-<details class="fc"><summary>„Find the GCD and LCM of two numbers.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> algoritmul lui Euclid cu resturi, O(log min(a, b)). Cmmmc = a / cmmdc · b; împarți întâi ca să nu depășești int-ul.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int gcd(int a, int b)
-{
-    while (b != 0)
-    {
-        int r = a % b;
-        a = b;
-        b = r;
-    }
-    return a;
-}
-
-int main()
-{
-    int a, b;
-    cin &gt;&gt; a &gt;&gt; b;
-    int g = gcd(a, b);
-    cout &lt;&lt; &quot;gcd &quot; &lt;&lt; g &lt;&lt; &quot;, lcm &quot; &lt;&lt; a / g * b &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>84 36</pre></div><div><small>Afișează</small><pre>gcd 12, lcm 252</pre></div></div>
-</div></details>
-<details class="fc"><summary>„Write Fibonacci. Why is the recursive version slow?”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> iterativ ții doar ultimele două valori: O(n) timp, O(1) memorie. Recursiv, fiecare apel face încă două, deci numărul de apeluri crește exponențial.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-long long fibIter(int n)
-{
-    long long a = 0, b = 1;
-    for (int i = 0; i &lt; n; i++)
-    {
-        long long c = a + b;
-        a = b;
-        b = c;
-    }
-    return a;
-}
-
-long long calls = 0;
-
-long long fibRec(int n)
-{
-    calls++;
-    if (n &lt; 2)
-        return n;
-    return fibRec(n - 1) + fibRec(n - 2);
-}
-
-int main()
-{
-    cout &lt;&lt; fibIter(10) &lt;&lt; &#x27; &#x27; &lt;&lt; fibIter(50) &lt;&lt; &#x27;\n&#x27;;
-    cout &lt;&lt; fibRec(30) &lt;&lt; &quot; after &quot; &lt;&lt; calls &lt;&lt; &quot; calls\n&quot;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>55 12586269025
-832040 after 2692537 calls</pre></div></div>
-<p class="small"><b>Cazuri limită:</b> fib(50) = 12.586.269.025 nu încape în int, de aici <code>long long</code>.</p>
-</div></details>
-<details class="fc"><summary>„Implement bubble sort.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> compari vecinii și îi schimbi dacă sunt în ordinea greșită. După fiecare trecere, cel mai mare element ajunge la final. Dacă o trecere nu schimbă nimic, tabloul e sortat și te oprești: O(n) pe un tablou deja sortat, O(n²) în rest.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-void bubbleSort(int v[], int n)
-{
-    bool swapped = true;
-    for (int pass = 0; pass &lt; n - 1 &amp;&amp; swapped; pass++)
-    {
-        swapped = false;
-        for (int i = 0; i &lt; n - 1 - pass; i++)
-            if (v[i] &gt; v[i + 1])
-            {
-                int t = v[i];
-                v[i] = v[i + 1];
-                v[i + 1] = t;
-                swapped = true;
-            }
-    }
-}
-
-int main()
-{
-    int n, v[1000];
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-        cin &gt;&gt; v[i];
-    bubbleSort(v, n);
-    for (int i = 0; i &lt; n; i++)
-        cout &lt;&lt; v[i] &lt;&lt; &#x27; &#x27;;
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>6
-5 1 4 2 8 0</pre></div><div><small>Afișează</small><pre>0 1 2 4 5 8</pre></div></div>
-</div></details>
-<details class="fc"><summary>„Implement binary search.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> pe un tablou sortat, compari cu mijlocul și păstrezi jumătatea potrivită. Returnează poziția sau −1. O(log n).</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int binarySearch(int v[], int n, int x)
-{
-    int left = 0, right = n - 1;
-    while (left &lt;= right)
-    {
-        int mid = left + (right - left) / 2;
-        if (v[mid] == x)
-            return mid;
-        if (v[mid] &lt; x)
-            left = mid + 1;
-        else
-            right = mid - 1;
-    }
-    return -1;
-}
-
-int main()
-{
-    int v[8] = {1, 3, 4, 7, 9, 11, 15, 20};
-    cout &lt;&lt; binarySearch(v, 8, 9) &lt;&lt; &#x27; &#x27; &lt;&lt; binarySearch(v, 8, 5) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>4 -1</pre></div></div>
-</div></details>
-<details class="fc"><summary>„Count the odd numbers whose tens digit is also odd.” <span>raportat în HK</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> cifra zecilor e <code>x / 10 % 10</code>. O(n).</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int main()
-{
-    int n, x, cnt = 0;
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-    {
-        cin &gt;&gt; x;
-        int tens = x / 10 % 10;
-        if (x % 2 != 0 &amp;&amp; tens % 2 != 0)
-            cnt++;
-    }
-    cout &lt;&lt; cnt &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>8
-135 31 7 57 210 999 13 -35</pre></div><div><small>Afișează</small><pre>6</pre></div></div>
-<p class="small"><b>Capcana:</b> în C++, <code>-35 % 2</code> dă −1, nu 1. Cu <code>x % 2 == 1</code> ai pierde numerele negative; <code>!= 0</code> le prinde (aici −35 e numărat).</p>
-</div></details>
-<details class="fc"><summary>„FizzBuzz.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> pentru 1…n afișezi Fizz la multiplii de 3, Buzz la multiplii de 5 și FizzBuzz la multiplii de 15. Testul pentru 15 trebuie pus primul.</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int main()
-{
-    for (int i = 1; i &lt;= 15; i++)
-    {
-        if (i % 15 == 0)
-            cout &lt;&lt; &quot;FizzBuzz&quot;;
-        else if (i % 3 == 0)
-            cout &lt;&lt; &quot;Fizz&quot;;
-        else if (i % 5 == 0)
-            cout &lt;&lt; &quot;Buzz&quot;;
-        else
-            cout &lt;&lt; i;
-        cout &lt;&lt; &#x27; &#x27;;
-    }
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Afișează</small><pre>1 2 Fizz 4 Buzz Fizz 7 8 Fizz Buzz 11 Fizz 13 14 FizzBuzz</pre></div></div>
-</div></details>
-<details class="fc"><summary>„Check if a word is a palindrome.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> doi indici, de la capete spre mijloc; la prima pereche diferită răspunsul e nu. O(n).</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-#include &lt;cstring&gt;
-using namespace std;
-
-bool isPalindrome(char s[])
-{
-    int i = 0, j = strlen(s) - 1;
-    while (i &lt; j)
-    {
-        if (s[i] != s[j])
-            return false;
-        i++;
-        j--;
-    }
-    return true;
-}
-
-int main()
-{
-    char s[101];
-    while (cin &gt;&gt; s)
-        cout &lt;&lt; s &lt;&lt; &#x27; &#x27; &lt;&lt; (isPalindrome(s) ? &quot;yes&quot; : &quot;no&quot;) &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>level coral abba</pre></div><div><small>Afișează</small><pre>level yes
-coral no
-abba yes</pre></div></div>
-<p class="small">În Python: <code>s == s[::-1]</code>.</p>
-</div></details>
-<details class="fc"><summary>„Find the most frequent element. Find the duplicates.”<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<p><b>Ideea:</b> când valorile sunt mici (aici 0…1000), un vector de frecvență: O(n + k). Altfel, sortezi și compari vecinii, O(n log n), sau folosești un hash map, O(n) în medie. Varianta cu două <code>for</code>-uri e O(n²).</p>
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>#include &lt;iostream&gt;
-using namespace std;
-
-int freq[1001];
-
-int main()
-{
-    int n, x;
-    cin &gt;&gt; n;
-    for (int i = 0; i &lt; n; i++)
-    {
-        cin &gt;&gt; x;
-        freq[x]++;
-    }
-    int best = 0;
-    for (int v = 1; v &lt;= 1000; v++)
-        if (freq[v] &gt; freq[best])
-            best = v;
-    cout &lt;&lt; &quot;most frequent: &quot; &lt;&lt; best &lt;&lt; &quot; (&quot; &lt;&lt; freq[best] &lt;&lt; &quot; times)\n&quot;;
-    cout &lt;&lt; &quot;duplicates:&quot;;
-    for (int v = 0; v &lt;= 1000; v++)
-        if (freq[v] &gt; 1)
-            cout &lt;&lt; &#x27; &#x27; &lt;&lt; v;
-    cout &lt;&lt; &#x27;\n&#x27;;
-    return 0;
-}</code></pre></div>
-<div class="io"><div><small>Intrare</small><pre>9
-3 7 3 1 7 3 9 0 7</pre></div><div><small>Afișează</small><pre>most frequent: 3 (3 times)
-duplicates: 3 7</pre></div></div>
-<p class="small">La egalitate (3 și 7 apar de câte 3 ori), <code>&gt;</code> păstrează valoarea mai mică.</p>
-</div></details>
-</div>
-
-<h3 id="ce-afiseaza">Ce afișează?</h3>
-<p>Citește codul, spune rezultatul cu voce tare, apoi deschide răspunsul.</p>
-<div class="acc">
-<details class="fc"><summary>Împărțirea întreagă și restul<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int a = 7, b = 2;
-cout &lt;&lt; a / b &lt;&lt; &#x27; &#x27; &lt;&lt; a % b &lt;&lt; &#x27; &#x27;;
-cout &lt;&lt; (double)a / b &lt;&lt; &#x27; &#x27; &lt;&lt; a / b * 1.0 &lt;&lt; &#x27;\n&#x27;;
-cout &lt;&lt; -7 / 2 &lt;&lt; &#x27; &#x27; &lt;&lt; -7 % 2 &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>3 1 3.5 3
--3 -1</pre></div></div>
-<ul class="small">
-<li><code>7 / 2</code> = 3, pentru că amândouă sunt int și partea fracționară se taie. <code>7 % 2</code> = 1.</li>
-<li><code>(double)a / b</code> = 3.5: convertești înainte de împărțire. <code>a / b * 1.0</code> = 3: împărțirea s-a făcut deja în int.</li>
-<li><code>-7 / 2</code> = −3 (C++ taie spre zero), iar <code>-7 % 2</code> = −1 (restul are semnul primului număr).</li>
-</ul></details>
-</div></details>
-<details class="fc"><summary>i++ și ++i<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int i = 5;
-int a = i++;
-int b = ++i;
-cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27; &#x27; &lt;&lt; i &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>5 7 7</pre></div></div>
-<p class="small"><code>i++</code> întoarce valoarea veche (5), apoi i devine 6. <code>++i</code> crește întâi (7) și întoarce 7.</p></details>
-</div></details>
-<details class="fc"><summary>O variabilă static<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int counter()
-{
-    static int c = 0;
-    c++;
-    return c;
-}
-
-int plain()
-{
-    int c = 0;
-    c++;
-    return c;
-}
-
-int main()
-{
-    for (int i = 0; i &lt; 3; i++)
-        cout &lt;&lt; counter() &lt;&lt; &#x27; &#x27;;
-    for (int i = 0; i &lt; 3; i++)
-        cout &lt;&lt; plain() &lt;&lt; &#x27; &#x27;;
-    cout &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>1 2 3 1 1 1</pre></div></div>
-<p class="small"><code>static int c</code> se inițializează o singură dată și își păstrează valoarea între apeluri. Fără <code>static</code>, c e creat din nou la fiecare apel.</p></details>
-</div></details>
-<details class="fc"><summary>Prin valoare și prin referință<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>void f(int x) { x = x + 10; }
-void g(int &amp;x) { x = x + 10; }
-
-int main()
-{
-    int a = 1;
-    f(a);
-    cout &lt;&lt; a &lt;&lt; &#x27; &#x27;;
-    g(a);
-    cout &lt;&lt; a &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>1 11</pre></div></div>
-<p class="small"><code>f</code> primește o copie, deci a rămâne 1. <code>g</code> primește o referință, adică alt nume pentru a, deci a devine 11.</p></details>
-</div></details>
-<details class="fc"><summary>x − 1, x, ~x <span>raportat în HK</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int x = 5;
-cout &lt;&lt; x - 1 &lt;&lt; &#x27; &#x27; &lt;&lt; x &lt;&lt; &#x27; &#x27; &lt;&lt; ~x &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>4 5 -6</pre></div></div>
-<p class="small"><code>~</code> inversează toți biții. În complement față de 2, <code>~x</code> = −x − 1, deci ~5 = −6.</p></details>
-</div></details>
-<details class="fc"><summary>Caractere ca numere<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>char c = &#x27;a&#x27;;
-c = c + 2;
-char d = &#x27;7&#x27;;
-cout &lt;&lt; c &lt;&lt; &#x27; &#x27; &lt;&lt; (int)c &lt;&lt; &#x27; &#x27; &lt;&lt; d - &#x27;0&#x27; &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>c 99 7</pre></div></div>
-<p class="small">'a' are codul ASCII 97, deci c ajunge la 99, adică 'c'. <code>'7' - '0'</code> = 7: așa scoți cifra dintr-un caracter.</p></details>
-</div></details>
-<details class="fc"><summary>O buclă cu pasul 2<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int s = 0;
-for (int i = 1; i &lt; 10; i += 2)
-    s += i;
-cout &lt;&lt; s &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>25</pre></div></div>
-<p class="small">i ia valorile 1, 3, 5, 7, 9; suma e 25. La i = 11 condiția <code>i &lt; 10</code> e falsă.</p></details>
-</div></details>
-<details class="fc"><summary>O recursie care afișează<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>void p(int n)
-{
-    if (n == 0)
-        return;
-    p(n / 2);
-    cout &lt;&lt; n % 2;
-}
-
-int main()
-{
-    p(13);
-    cout &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>1101</pre></div></div>
-<p class="small">Afișarea vine după apelul recursiv, deci resturile apar în ordine inversă: 13 scris în baza 2 = 1101.</p></details>
-</div></details>
-<details class="fc"><summary>int înmulțit cu int<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">C++</span><pre class="code"><code>int x = 50000;
-long long y = (long long)x * x;
-cout &lt;&lt; y &lt;&lt; &#x27;\n&#x27;;</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>2500000000</pre></div></div>
-<p class="small">50000 · 50000 = 2,5 miliarde depășește int-ul. <code>(long long)x</code> convertește înainte de înmulțire. Cu <code>long long y = x * x;</code> nu merge: înmulțirea se face tot în int, iar conversia vine prea târziu.</p></details>
-</div></details>
-<details class="fc"><summary>Python: liste și împărțire<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">Python</span><pre class="code"><code>a = [1, 2]
-b = a
-b.append(3)
-print(a)
-print(7 // 2, 7 / 2, -7 // 2, -7 % 2)
-print(0.1 + 0.2)</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>[1, 2, 3]
-3 3.5 -4 1
-0.30000000000000004</pre></div></div>
-<ul class="small">
-<li><code>b = a</code> nu copiază: același obiect are două nume, deci <code>a</code> devine [1, 2, 3].</li>
-<li><code>7 // 2</code> = 3, <code>7 / 2</code> = 3.5, <code>-7 // 2</code> = −4 (rotunjire în jos, nu spre zero ca în C++), <code>-7 % 2</code> = 1.</li>
-<li>0.1 nu se poate scrie exact în binar, de unde 0.30000000000000004.</li>
-</ul></details>
-</div></details>
-<details class="fc"><summary>Python: list comprehension și sorted<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
-<div class="cb"><span class="cbl">Python</span><pre class="code"><code>nums = [5, 3, 8, 1]
-squares = [x * x for x in nums if x % 2 == 1]
-print(squares)
-print(sorted(nums), nums)
-print(max(nums), sum(nums), len(nums))</code></pre></div>
-<details class="ans"><summary>Arată răspunsul</summary>
-<div class="io"><div><small>Afișează</small><pre>[25, 9, 1]
-[1, 3, 5, 8] [5, 3, 8, 1]
-8 17 4</pre></div></div>
-<p class="small">Comprehension-ul păstrează impare și le ridică la pătrat: 5, 3, 1 → [25, 9, 1]. <code>sorted()</code> întoarce o listă nouă; <code>nums</code> rămâne neschimbată.</p></details>
-</div></details>
-</div>
 </div>
 <nav class="pn" aria-label="Paginile vecine"><a href="tehnic.html"><small>Înapoi</small><b>Tehnic</b></a><a class="nx" href="program.html"><small>Următoarea</small><b>Programul</b></a></nav>
 <p class="foot">Site de pregătire: fără linkuri de întâlnire, numere de aplicație sau date din pașaport. Actualizat 18 dec. 2026.</p>
 </article>
-<aside class="rail" aria-label="Pe această pagină"><p>Pe această pagină</p><nav class="toc"><a href="#ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</a><a href="#daca-iti-dau-o-problema">Dacă îți dau o problemă</a><a href="#experienta-ta-de-programare">Experiența ta de programare</a><a href="#concepte">Concepte</a><a href="#programe-scurte">Programe scurte</a><a href="#ce-afiseaza">Ce afișează?</a></nav></aside>
+<aside class="rail" aria-label="Pe această pagină"><p>Pe această pagină</p><nav class="toc"><a href="#ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</a><a href="#cum-inveti-de-aici">Cum înveți de aici</a><a href="#1-bazele">1. Bazele</a><a href="#2-complexitatea">2. Complexitatea</a><a href="#3-structuri-de-date">3. Structuri de date</a><a href="#4-algoritmi">4. Algoritmi</a><a href="#5-memoria-si-numerele">5. Memoria și numerele</a><a href="#6-programarea-orientata-pe-obiecte">6. Programarea orientată pe obiecte</a><a href="#7-limbaje-si-unelte">7. Limbaje și unelte</a><a href="#probleme-clasice-in-cuvinte">Probleme clasice, în cuvinte</a><a href="#recapitulare">Recapitulare</a><a href="#cum-vorbesti-despre-cod">Cum vorbești despre cod</a><a href="#experienta-ta-de-programare">Experiența ta de programare</a></nav></aside>
 </div>
 </div>
 </div>

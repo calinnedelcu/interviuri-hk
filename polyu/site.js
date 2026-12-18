@@ -143,4 +143,42 @@ if(qd){
   addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
   show();
 }
+/* concept cards: known marks, open from #hash, recap quiz */
+const LC=[...document.querySelectorAll('details.lc')];
+if(LC.length){
+  let K=load('known');
+  const paintK=()=>{const n=LC.filter(d=>K[d.id]).length;
+    document.querySelectorAll('.js-knum').forEach(e=>e.textContent=n+' din '+LC.length);
+    document.querySelectorAll('.js-kbar').forEach(e=>e.style.width=(100*n/LC.length)+'%');
+    LC.forEach(d=>{const k=!!K[d.id];d.classList.toggle('known',k);const b=d.querySelector('.know');if(b){b.setAttribute('aria-pressed',String(k));b.querySelector('span').textContent=k?'O știi':'Marchează că o știi'}})};
+  LC.forEach(d=>d.querySelector('.know')?.addEventListener('click',()=>{K[d.id]=!K[d.id];save('known',K);paintK()}));
+  paintK();
+  const openHash=()=>{const id=decodeURIComponent(location.hash.slice(1));const t=id&&document.getElementById(id);if(t&&t.matches('details.lc')){t.open=true;requestAnimationFrame(()=>t.scrollIntoView({block:'start'}))}};
+  openHash();addEventListener('hashchange',openHash);
+  const kq=$('kq');
+  if(kq){
+    const Q=[];
+    LC.forEach(d=>d.querySelectorAll('details.qa').forEach((x,i)=>Q.push({id:d.id+'-'+i,card:d.id,c:d.dataset.t||'',q:x.querySelector('summary').textContent,a:x.querySelector('.qa-a').innerHTML})));
+    let RS=load('recap'),cur=0;
+    const vis=()=>{const f=$('kflt').value;return Q.map((q,i)=>i).filter(i=>f==='all'||(f==='work'?RS[Q[i].id]==='work':!RS[Q[i].id]))};
+    const stats=()=>{const ok=Q.filter(q=>RS[q.id]==='ok').length,wk=Q.filter(q=>RS[q.id]==='work').length;$('kst').textContent=ok+' știute · '+wk+' de repetat · '+(Q.length-ok-wk)+' neîncercate'};
+    const show=()=>{const v=vis();stats();
+      if(!v.length){$('kn').textContent='0 întrebări';$('kc').textContent='';kq.textContent='Nu e nicio întrebare în filtrul ăsta.';$('ka').hidden=true;return}
+      if(!v.includes(cur))cur=v[0];
+      const q=Q[cur];$('kn').textContent='Întrebarea '+(v.indexOf(cur)+1)+' din '+v.length;$('kc').textContent=q.c;kq.textContent=q.q;
+      $('ka').innerHTML=q.a;$('ka').hidden=true;$('kshow').querySelector('span').textContent='Arată răspunsul';$('kgo').href='#'+q.card;
+      $('rok').setAttribute('aria-pressed',String(RS[q.id]==='ok'));$('rwk').setAttribute('aria-pressed',String(RS[q.id]==='work'))};
+    const step=d=>{const v=vis();if(!v.length)return;let k=v.indexOf(cur);k=k<0?0:(k+d+v.length)%v.length;cur=v[k];show()};
+    $('knext').addEventListener('click',()=>step(1));
+    $('kprev').addEventListener('click',()=>step(-1));
+    $('krand').addEventListener('click',()=>{const v=vis().filter(i=>i!==cur);if(v.length){cur=v[Math.floor(Math.random()*v.length)];show()}});
+    $('kshow').addEventListener('click',()=>{const a=$('ka');a.hidden=!a.hidden;$('kshow').querySelector('span').textContent=a.hidden?'Arată răspunsul':'Ascunde răspunsul'});
+    const rate=v=>{const id=Q[cur].id;if(RS[id]===v)delete RS[id];else RS[id]=v;save('recap',RS);$('rok').setAttribute('aria-pressed',String(RS[id]==='ok'));$('rwk').setAttribute('aria-pressed',String(RS[id]==='work'));stats()};
+    $('rok').addEventListener('click',()=>rate('ok'));
+    $('rwk').addEventListener('click',()=>rate('work'));
+    $('kflt').addEventListener('change',show);
+    $('kreset').addEventListener('click',()=>{RS={};save('recap',RS);show()});
+    show();
+  }
+}
 });
