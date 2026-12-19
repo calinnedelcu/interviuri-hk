@@ -43,9 +43,8 @@ if(t0){tick();setInterval(tick,30000)}
 
 /* hub cards */
 document.querySelectorAll('.hcard[data-s]').forEach(c=>{const s=c.dataset.s;const rd=k=>{try{return JSON.parse(localStorage.getItem(s+'-'+k))||{}}catch(e){return {}}};
-  const l=Object.values(rd('learned')).filter(Boolean).length,q=Object.values(rd('practice')).filter(v=>v==='ok').length,qe=c.querySelector('.js-hq'),n=+qe.dataset.n;
-  const he=c.querySelector('.js-hl'),T=+he.dataset.t||8;he.textContent=Math.min(l,T)+'/'+T;c.querySelector('.js-hlb').style.width=Math.min(100,100*l/T)+'%';
-  qe.textContent=q+'/'+n;c.querySelector('.js-hqb').style.width=(n?100*q/n:0)+'%'});
+  const l=Object.values(rd('learned')).filter(Boolean).length;
+  const he=c.querySelector('.js-hl'),T=+he.dataset.t||8;he.textContent=Math.min(l,T)+'/'+T;c.querySelector('.js-hlb').style.width=Math.min(100,100*l/T)+'%';});
 
 /* checklist */
 let C=load('check');
