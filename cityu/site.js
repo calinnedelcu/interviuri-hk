@@ -177,7 +177,7 @@ if(LC.length){
     $('rok').addEventListener('click',()=>rate('ok'));
     $('rwk').addEventListener('click',()=>rate('work'));
     $('kflt').addEventListener('change',show);
-    $('kreset').addEventListener('click',()=>{RS={};save('recap',RS);show()});
+    $('kreset').addEventListener('click',()=>{Q.forEach(q=>delete RS[q.id]);save('recap',RS);show()});
     show();
   }
 }
