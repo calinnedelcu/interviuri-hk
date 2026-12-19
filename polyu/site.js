@@ -96,58 +96,6 @@ addEventListener('keydown',e=>{
   if(si&&!typing&&(e.key==='/'||((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'))){e.preventDefault();si.focus()}
 });
 
-/* practice */
-const qd=$('qdata');
-if(qd){
-  const Q=JSON.parse(qd.textContent);
-  let cur=Math.max(0,Q.findIndex(q=>'#'+q.id===location.hash)),filter='all',tm=null,left=0;
-  const visible=()=>Q.map((q,i)=>i).filter(i=>filter==='all'||(filter==='work'&&P[Q[i].id]==='work')||(filter==='new'&&!P[Q[i].id]));
-  const stopT=()=>{clearInterval(tm);tm=null;$('tgol').textContent='Pornește cronometrul'};
-  const drawT=()=>{const tot=Q[cur].sec,used=tot-left;$('tbar').style.width=Math.min(100,100*used/tot)+'%';
-    const a=Math.abs(left);$('tval').textContent=(left<0?'+':'')+Math.floor(a/60)+':'+String(a%60).padStart(2,'0');
-    $('timer').classList.toggle('over',left<0)};
-  const dur=s=>s>=60?Math.floor(s/60)+' min'+(s%60?' '+s%60+' s':''):s+' s';
-  const list=()=>{
-    const v=visible();
-    $('qlist').innerHTML=v.map(i=>{const st=P[Q[i].id];return '<button type="button" class="qrow'+(i===cur?' cur':'')+(st==='ok'?' ok':st==='work'?' wk':'')+'" data-i="'+i+'"><span class="dot"></span><span class="qq">'+esc(Q[i].q)+'</span><span class="qc">'+esc(Q[i].cat)+'</span></button>'}).join('')||'<p>Nicio întrebare în filtrul ăsta.</p>';
-    const ok=Q.filter(q=>P[q.id]==='ok').length,wk=Q.filter(q=>P[q.id]==='work').length;
-    $('tok').textContent=ok;$('twk').textContent=wk;$('tnw').textContent=Q.length-ok-wk;
-  };
-  const show=()=>{
-    const q=Q[cur];stopT();left=q.sec;drawT();
-    $('qn').textContent='Întrebarea '+(cur+1)+' din '+Q.length;
-    $('qc').textContent=q.cat;$('ql').textContent=q.lk;$('qt').textContent=q.q;
-    $('qs').textContent='Răspunde cu voce tare, în engleză. Țintă: '+dur(q.sec)+'.';
-    $('hints').hidden=true;$('hbl').textContent='Arată indiciile';
-    $('hl').innerHTML=q.h.map(x=>'<li>'+esc(x)+'</li>').join('');
-    $('hsee').innerHTML=q.see?'Detalii: <a href="'+esc(q.see[0])+'">'+esc(q.see[1])+'</a>':'';
-    const fill=x=>esc(x).replace(/\[(.+?)\]/g,'<span class="fill">[$1]</span>');
-    $('ansp').hidden=true;$('abl').textContent='Arată răspunsul';
-    $('al').innerHTML=(q.a||[]).map(x=>'<p>'+fill(x)+'</p>').join('');
-    $('an').innerHTML=(q.n||[]).map(x=>'<li>'+fill(x)+'</li>').join('');$('an').hidden=!(q.n&&q.n.length);
-    $('af').innerHTML=(q.f||[]).map(f=>'<details class="qa"><summary>Dacă te întreabă și: '+esc(f.q)+'</summary><div class="qa-a">'+f.a.map(x=>'<p>'+fill(x)+'</p>').join('')+'</div></details>').join('');
-    $('rok').setAttribute('aria-pressed',String(P[q.id]==='ok'));
-    $('rwk').setAttribute('aria-pressed',String(P[q.id]==='work'));
-    list();
-  };
-  const step=d=>{const v=visible();if(!v.length)return;let k=v.indexOf(cur);k=k<0?0:(k+d+v.length)%v.length;cur=v[k];show()};
-  $('next').addEventListener('click',()=>step(1));
-  $('prev').addEventListener('click',()=>step(-1));
-  $('rand').addEventListener('click',()=>{const v=visible().filter(i=>i!==cur);if(v.length){cur=v[Math.floor(Math.random()*v.length)];show()}});
-  $('hbtn').addEventListener('click',()=>{const h=$('hints');h.hidden=!h.hidden;$('hbl').textContent=h.hidden?'Arată indiciile':'Ascunde indiciile'});
-  $('abtn').addEventListener('click',()=>{const h=$('ansp');h.hidden=!h.hidden;$('abl').textContent=h.hidden?'Arată răspunsul':'Ascunde răspunsul'});
-  $('tgo').addEventListener('click',()=>{if(tm){stopT();return}$('tgol').textContent='Oprește';tm=setInterval(()=>{left--;drawT()},1000)});
-  $('trs').addEventListener('click',()=>{stopT();left=Q[cur].sec;drawT()});
-  const rate=v=>{const id=Q[cur].id;if(P[id]===v)delete P[id];else P[id]=v;save('practice',P);$('rok').setAttribute('aria-pressed',String(P[id]==='ok'));$('rwk').setAttribute('aria-pressed',String(P[id]==='work'));list()};
-  $('rok').addEventListener('click',()=>rate('ok'));
-  $('rwk').addEventListener('click',()=>rate('work'));
-  $('flt').addEventListener('change',e=>{filter=e.target.value;const v=visible();if(v.length&&!v.includes(cur))cur=v[0];show()});
-  $('qlist').addEventListener('click',e=>{const b=e.target.closest('.qrow');if(b){cur=+b.dataset.i;show();$('card').scrollIntoView({block:'start'})}});
-  const rs=$('reset');rs.addEventListener('click',()=>{if(rs.dataset.sure){P={};save('practice',P);delete rs.dataset.sure;rs.textContent='Șterge notele';show()}else{rs.dataset.sure='1';rs.textContent='Sigur? Apasă încă o dată'}});
-  addEventListener('hashchange',()=>{const k=Q.findIndex(q=>'#'+q.id===location.hash);if(k>=0){cur=k;show()}});
-  addEventListener('keydown',e=>{if(e.target.closest('input,select,textarea'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
-  show();
-}
 /* concept cards: known marks, open from #hash, recap quiz */
 const LC=[...document.querySelectorAll('details.lc')];
 if(LC.length){
@@ -185,5 +133,29 @@ if(LC.length){
     $('kreset').addEventListener('click',()=>{Q.forEach(q=>delete RS[q.id]);save('recap',RS);show()});
     show();
   }
+}
+
+/* multiple-choice quiz */
+const qzd=$('quizdata');
+if(qzd){
+  const ALL=JSON.parse(qzd.textContent),pg=$('qz').dataset.p;let B=load('quiz'),order=[],i=0,score=0,done=false;
+  const mix=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+  const best=()=>{$('qzbest').textContent=B[pg]!=null?'Cel mai bun scor: '+B[pg]+' din '+ALL.length+'.':''};
+  const start=()=>{order=mix(ALL.map((q,k)=>k));i=0;score=0;show()};
+  const show=()=>{done=false;const q=ALL[order[i]];
+    $('qzn').textContent='Întrebarea '+(i+1)+' din '+ALL.length;$('qzs').textContent='Scor: '+score;$('qzb').style.width=(100*i/ALL.length)+'%';
+    $('qzq').textContent=q.q;$('qze').hidden=true;$('qznext').hidden=true;
+    $('qzo').innerHTML=q.o.map((o,k)=>'<button type="button" class="qo" data-k="'+k+'">'+esc(o)+'</button>').join('');best()};
+  const end=()=>{if(B[pg]==null||score>B[pg]){B[pg]=score;save('quiz',B)}
+    $('qzn').textContent='Gata';$('qzs').textContent='Scor: '+score+' din '+ALL.length;$('qzb').style.width='100%';
+    $('qzq').textContent=score===ALL.length?'Toate corecte.':'Ai '+score+' din '+ALL.length+' corecte. Reia quizul și uită-te la explicațiile la care ai greșit.';
+    $('qzo').innerHTML='';$('qze').hidden=true;$('qznext').hidden=false;$('qznext').firstChild.textContent='Reia quizul';i=-1;best()};
+  $('qzo').addEventListener('click',e=>{const b=e.target.closest('.qo');if(!b||done)return;done=true;const q=ALL[order[i]],k=+b.dataset.k;
+    if(k===q.c)score++;
+    $('qzo').querySelectorAll('.qo').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.c)x.classList.add('ok');else if(x===b)x.classList.add('no')});
+    $('qze').innerHTML='<b>'+(k===q.c?'Corect.':'Greșit.')+'</b> '+esc(q.e);$('qze').hidden=false;$('qzs').textContent='Scor: '+score;
+    $('qznext').firstChild.textContent=i===ALL.length-1?'Vezi scorul':'Următoarea';$('qznext').hidden=false});
+  $('qznext').addEventListener('click',()=>{if(i===-1){start();return}if(i===ALL.length-1){end();return}i++;show()});
+  start();
 }
 });
