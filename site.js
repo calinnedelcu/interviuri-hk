@@ -153,7 +153,7 @@ if(qzd){
   $('qzo').addEventListener('click',e=>{const b=e.target.closest('.qo');if(!b||done)return;done=true;const q=ALL[order[i]],k=+b.dataset.k;
     if(k===q.c)score++;
     $('qzo').querySelectorAll('.qo').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.c)x.classList.add('ok');else if(x===b)x.classList.add('no')});
-    $('qze').innerHTML='<b>'+(k===q.c?'Corect.':'Greșit.')+'</b> '+esc(q.e);$('qze').hidden=false;$('qzs').textContent='Scor: '+score;
+    $('qze').innerHTML='<b>'+(k===q.c?'Correct.':'Wrong.')+'</b> '+esc(q.e);$('qze').hidden=false;$('qzs').textContent='Scor: '+score;
     $('qznext').firstChild.textContent=i===ALL.length-1?'Vezi scorul':'Următoarea';$('qznext').hidden=false});
   $('qznext').addEventListener('click',()=>{if(i===-1){start();return}if(i===ALL.length-1){end();return}i++;show()});
   start();
