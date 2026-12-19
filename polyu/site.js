@@ -122,6 +122,11 @@ if(qd){
     $('hints').hidden=true;$('hbl').textContent='Arată indiciile';
     $('hl').innerHTML=q.h.map(x=>'<li>'+esc(x)+'</li>').join('');
     $('hsee').innerHTML=q.see?'Detalii: <a href="'+esc(q.see[0])+'">'+esc(q.see[1])+'</a>':'';
+    const fill=x=>esc(x).replace(/\[(.+?)\]/g,'<span class="fill">[$1]</span>');
+    $('ansp').hidden=true;$('abl').textContent='Arată răspunsul';
+    $('al').innerHTML=(q.a||[]).map(x=>'<p>'+fill(x)+'</p>').join('');
+    $('an').innerHTML=(q.n||[]).map(x=>'<li>'+fill(x)+'</li>').join('');$('an').hidden=!(q.n&&q.n.length);
+    $('af').innerHTML=(q.f||[]).map(f=>'<details class="qa"><summary>Dacă te întreabă și: '+esc(f.q)+'</summary><div class="qa-a">'+f.a.map(x=>'<p>'+fill(x)+'</p>').join('')+'</div></details>').join('');
     $('rok').setAttribute('aria-pressed',String(P[q.id]==='ok'));
     $('rwk').setAttribute('aria-pressed',String(P[q.id]==='work'));
     list();
@@ -131,6 +136,7 @@ if(qd){
   $('prev').addEventListener('click',()=>step(-1));
   $('rand').addEventListener('click',()=>{const v=visible().filter(i=>i!==cur);if(v.length){cur=v[Math.floor(Math.random()*v.length)];show()}});
   $('hbtn').addEventListener('click',()=>{const h=$('hints');h.hidden=!h.hidden;$('hbl').textContent=h.hidden?'Arată indiciile':'Ascunde indiciile'});
+  $('abtn').addEventListener('click',()=>{const h=$('ansp');h.hidden=!h.hidden;$('abl').textContent=h.hidden?'Arată răspunsul':'Ascunde răspunsul'});
   $('tgo').addEventListener('click',()=>{if(tm){stopT();return}$('tgol').textContent='Oprește';tm=setInterval(()=>{left--;drawT()},1000)});
   $('trs').addEventListener('click',()=>{stopT();left=Q[cur].sec;drawT()});
   const rate=v=>{const id=Q[cur].id;if(P[id]===v)delete P[id];else P[id]=v;save('practice',P);$('rok').setAttribute('aria-pressed',String(P[id]==='ok'));$('rwk').setAttribute('aria-pressed',String(P[id]==='work'));list()};
