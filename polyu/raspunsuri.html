@@ -32,7 +32,7 @@
 <nav class="crumbs" aria-label="Unde ești"><a href="index.html">Acasă</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Interviul</span></nav>
 <h1>Răspunsurile de învățat</h1>
 <p class="lede">Toate răspunsurile scrise, câte unul pe card, pe categorii. Sunt făcute din textele tale de la HKUST și JS3180, din PS și din CV. Unde vezi text galben între paranteze drepte, completezi tu: e ceva ce știi doar tu.</p>
-<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~59 min de citit</span><button class="learn" type="button" data-p="raspunsuri" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
+<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~69 min de citit</span><button class="learn" type="button" data-p="raspunsuri" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
 <details class="toc-m"><summary>Pe această pagină <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav class="toc"><a href="#cum-inveti-de-aici">Cum înveți de aici</a><a href="#general">General</a><a href="#motivatie">Motivație</a><a href="#opinie">Opinie</a><a href="#tehnic">Tehnic</a><a href="#program">Program</a><a href="#proiecte">Proiecte</a><a href="#personal">Personal</a><a href="#planuri">Planuri</a><a href="#scoala">Școala</a><a href="#programare">Programare</a><a href="#probleme-de-baza">Probleme de bază</a><a href="#final">Final</a></nav></details>
 <div class="content">
 <h3 id="cum-inveti-de-aici">Cum înveți de aici</h3>
@@ -108,6 +108,20 @@
 </div></details>
 <details class="fc lc" id="a-array" data-t="Tehnic"><summary>What is an array? What is the difference between an array and a list?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Array: elemente unul după altul în memorie, dimensiune fixă, acces v[i] în O(1), inserare la mijloc O(n).</li><li>Listă înlănțuită: noduri cu valoare și pointer; inserare O(1) după ce ai ajuns la poziție, acces la al k-lea O(n).</li><li>În Python, list e un array dinamic de referințe; append e O(1) în medie.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>struct Nod { int val; Nod *urm; };   // listă înlănțuită
+
+int main() {
+    int v[100] = {1, 2, 4, 5}, n = 4, k = 2, x = 3;
+    // tablou: memorie continuă, v[k] e acces direct, O(1)
+    // inserarea la poziția k mută tot ce e după ea: O(n)
+    for (int i = n; i &gt; k; i--) v[i] = v[i - 1];
+    v[k] = x; n++;
+
+    // listă: inserarea după un nod p e O(1),
+    // dar ca să ajungi la al k-lea element mergi pas cu pas, O(k)
+    Nod *p = new Nod; p-&gt;val = 1; p-&gt;urm = NULL;
+    Nod *q = new Nod; q-&gt;val = x; q-&gt;urm = p-&gt;urm; p-&gt;urm = q;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>An array stores its elements one after another in memory, with a fixed size, so you can access any element by its index in constant time, O(1). But inserting in the middle means shifting everything after it, so that&#x27;s O(n).</p><p>A linked list stores each element in a separate node with a pointer to the next one. Inserting is O(1) once you&#x27;re at the right position, but to reach the k-th element you have to walk from the start, so access is O(n). In Python, a list is actually a dynamic array, so appending is O(1) on average.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -128,11 +142,23 @@
 </div></details>
 <details class="fc lc" id="a-loops" data-t="Tehnic"><summary>When would you use a for loop and when a while loop?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>for când știi câți pași faci; while când repeți până se schimbă o condiție.</li><li>Orice for se poate scrie cu while; do-while se execută cel puțin o dată.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 10, s = 0;
+for (int i = 1; i &lt;= n; i++)   // for: știi de câte ori repeți
+    s += i;
+while (n &gt; 0) {                // while: repeți până se îndeplinește ceva
+    s += n % 10;
+    n /= 10;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I use a for loop when I know how many times to repeat, like going through an array of n elements. I use a while loop when I repeat until a condition changes and don&#x27;t know in advance how many steps that will take, like reading input until it ends.</p><p>Any for loop can be written as a while loop. And a do-while runs at least once, because the condition is checked at the end.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-dice" data-t="Tehnic"><summary>You roll two dice. What is the probability that the sum is 11?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Doar (5,6) și (6,5): 2/36 = 1/18 ≈ 5,6%.</li><li>Suma 7: 1/6. Cel puțin un 6: 11/36.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int fav = 0;
+for (int a = 1; a &lt;= 6; a++)       // 6 · 6 = 36 de perechi egal de probabile
+    for (int b = 1; b &lt;= 6; b++)
+        if (a + b == 11) fav++;    // (5, 6) și (6, 5)
+cout &lt;&lt; fav &lt;&lt; &quot;/36&quot;;              // 2/36 = 1/18</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>The only ways to get 11 are 5 and 6, or 6 and 5, so 2 out of 36 equally likely outcomes, which is 1 in 18, about 5.6%. The most likely sum is 7, with 6 outcomes out of 36, so 1 in 6.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -143,11 +169,31 @@
 </div></details>
 <details class="fc lc" id="a-ptr" data-t="Tehnic"><summary>What is the difference between passing by value, by reference and with a pointer?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Valoare: funcția primește o copie. Referință: același obiect, alt nume.</li><li>Pointer: adresa obiectului; poate fi nulă sau schimbată.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>void valoare(int x)    { x = 5; }                 // schimbă o copie
+void referinta(int &amp;x) { x = 5; }                 // schimbă originalul
+void pointer(int *p)   { if (p != NULL) *p = 5; } // urmează adresa
+
+int main() {
+    int a = 1;
+    valoare(a);     // a rămâne 1
+    referinta(a);   // a devine 5
+    pointer(&amp;a);    // &amp;a = adresa lui a
+    cout &lt;&lt; a;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Passing by value gives the function a copy, so changes inside do not affect the original. Passing by reference gives it the same object under another name, so changes are visible outside, and it avoids copying big data.</p><p>A pointer holds the address of an object. You can follow it to reach the object, but it can also be null or point somewhere wrong, which is the source of many bugs.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-stackheap" data-t="Tehnic"><summary>What is the difference between the stack and the heap?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Stiva: variabile locale, automat, rapid, mărime limitată.</li><li>Heap: alocare dinamică, o ceri și o eliberezi tu; poate avea scurgeri.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int main() {
+    int x = 7;              // pe stivă: dispare când se termină funcția
+    int v[100] = {0};       // tot pe stivă, mărime fixă, știută dinainte
+    int n;
+    cin &gt;&gt; n;
+    int *h = new int[n];    // pe heap: mărimea o afli abia la rulare
+    h[0] = x + v[0];
+    delete[] h;             // de pe heap eliberezi tu memoria
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>The stack stores local variables and function calls. It is managed automatically: space is taken when a function is called and freed when it returns. It is fast but limited in size, and too deep a recursion overflows it.</p><p>The heap is for memory you request while the program runs, for example when you don&#x27;t know the size in advance. It lives until you free it, or until a garbage collector does. If you forget to free it, you get a memory leak.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -193,6 +239,11 @@
 </div></details>
 <details class="fc lc" id="a-encoding" data-t="Tehnic"><summary>How are text and characters stored in a computer?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Fiecare caracter are un număr: ASCII (128), Unicode (toate limbile).</li><li>UTF-8: 1–4 octeți per caracter.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>char c = &#x27;A&#x27;;
+cout &lt;&lt; (int)c;          // 65: în memorie, litera e un număr (codul ASCII)
+cout &lt;&lt; (char)(c + 1);   // B
+char s[] = &quot;Ana&quot;;        // &#x27;A&#x27;, &#x27;n&#x27;, &#x27;a&#x27;, &#x27;\0&#x27;: șirul se termină cu 0
+cout &lt;&lt; strlen(s);       // 3</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Each character is given a number. ASCII covers English letters, digits and symbols with 128 codes, for example 65 is the letter A.</p><p>Unicode covers the characters of almost all languages, and UTF-8 is the usual way of storing it, using one to four bytes per character, with ASCII characters taking one byte.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -203,21 +254,59 @@
 </div></details>
 <details class="fc lc" id="a-spacetime" data-t="Tehnic"><summary>What is a time-space trade-off? Give an example.<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Folosești mai multă memorie ca să ții rezultatele și să mergi mai repede.</li><li>Exemplu: memorarea la Fibonacci.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[101] = {0, 3, 1, 4, 1, 5}, s[101], n = 5;
+// sume parțiale: folosești memorie în plus...
+s[0] = 0;
+for (int i = 1; i &lt;= n; i++) s[i] = s[i - 1] + v[i];
+// ...și răspunzi la „suma de la st la dr” în O(1), nu în O(n)
+int st = 2, dr = 4;
+cout &lt;&lt; s[dr] - s[st - 1];   // 1 + 4 + 1 = 6</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Often you can make a program faster by using more memory, or save memory by doing more work. For example, naive recursive Fibonacci takes exponential time, but if you store each result the first time you compute it, it takes linear time and linear memory.</p><p>Hash tables are another example: they use extra memory to make lookups fast.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-dfsbfs" data-t="Tehnic"><summary>What is the difference between DFS and BFS? When do you use each?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>DFS: merge cât mai adânc, apoi se întoarce; stivă sau recursivitate.</li><li>BFS: nivel cu nivel, cu coadă; drumul cu cele mai puține muchii.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int a[101][101], n, viz[101], c[101];   // a = matricea de adiacență
+
+void dfs(int x) {                 // în adâncime: mergi cât poți, apoi te întorci
+    viz[x] = 1;
+    for (int y = 1; y &lt;= n; y++)
+        if (a[x][y] &amp;&amp; !viz[y]) dfs(y);
+}
+
+void bfs(int s) {                 // în lățime: pe niveluri, cu o coadă
+    int st = 0, dr = 0;
+    c[dr++] = s; viz[s] = 1;
+    while (st &lt; dr) {
+        int x = c[st++];
+        for (int y = 1; y &lt;= n; y++)
+            if (a[x][y] &amp;&amp; !viz[y]) { viz[y] = 1; c[dr++] = y; }
+    }
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Depth-first search goes as deep as it can along one path and then backtracks. It uses a stack, or recursion, and suits things like exploring all possibilities or detecting cycles.</p><p>Breadth-first search visits nodes level by level using a queue. In a graph where all edges count the same, it finds the path with the fewest edges.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-sortcmp" data-t="Tehnic"><summary>Compare insertion sort, selection sort and merge sort. Can any comparison sort beat n log n?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Inserție și selecție: O(n²), simple; merge sort: O(n log n).</li><li>Sortările prin comparații nu pot fi sub n log n în cazul cel mai rău.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {5, 2, 4, 1, 3}, n = 5;
+// sortare prin inserție: O(n²), dar rapidă pe date aproape sortate
+for (int i = 1; i &lt; n; i++) {
+    int x = v[i], j = i - 1;
+    while (j &gt;= 0 &amp;&amp; v[j] &gt; x) { v[j + 1] = v[j]; j--; }
+    v[j + 1] = x;
+}
+sort(v, v + n);   // din &lt;algorithm&gt;: O(n log n)</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Insertion sort and selection sort are O(n squared), but simple. Insertion sort is fast on nearly sorted data. Merge sort is O(n log n) in every case, but needs extra memory.</p><p>No sort that works only by comparing elements can do better than n log n in the worst case, because with n elements there are n factorial orders, and each comparison gives only one bit of information.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-treegraph" data-t="Tehnic"><summary>What is the difference between a tree and a graph?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Arborele: conectat, fără cicluri, o rădăcină.</li><li>Graful: noduri și muchii, oricât de legate.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int tata[101];         // arbore: fiecare nod are un singur părinte
+tata[1] = 0;           // 1 e rădăcina
+tata[2] = 1; tata[3] = 1; tata[4] = 2;
+
+int a[101][101] = {{0}};   // graf: orice nod se poate lega de oricare
+a[2][3] = a[3][2] = 1;     // muchie 2–3: acum pot exista cicluri</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>A graph is a set of nodes and edges between them. A tree is a special graph that is connected and has no cycles, so there is exactly one path between any two nodes. Usually it has a root, and every other node has one parent.</p><p>Trees model hierarchies, like folders in a file system. Graphs model more general connections, like roads or friendships.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -238,6 +327,20 @@
 </div></details>
 <details class="fc lc" id="a-testing" data-t="Tehnic"><summary>How do you test a program and find a bug?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Teste mici pentru fiecare funcție, inclusiv cazuri-limită.</li><li>Reproduci eroarea, restrângi, urmărești pas cu pas.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>bool prim(int n) {
+    if (n &lt; 2) return false;
+    for (int d = 2; d * d &lt;= n; d++)
+        if (n % d == 0) return false;
+    return true;
+}
+
+int main() {
+    // cazuri mici și margini: 0, 1, 2, un pătrat perfect (9, 25)
+    int t[] = {0, 1, 2, 3, 9, 25, 29};
+    for (int i = 0; i &lt; 7; i++)
+        cout &lt;&lt; t[i] &lt;&lt; &#x27;:&#x27; &lt;&lt; prim(t[i]) &lt;&lt; &#x27; &#x27;;   // aștept 0 0 1 1 0 0 1
+    // la un bug: afișezi valorile intermediare și vezi unde se strică
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I test small parts separately with unit tests, including edge cases like empty input, one element, the largest values and negative numbers. Then I test the parts together.</p><p>When there is a bug, I first reproduce it with the smallest input that fails, then narrow down where the result stops being what I expect, using prints or a debugger, and fix the cause. Then I keep that case as a test.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -412,26 +515,81 @@
 </div></details>
 <details class="fc lc" id="a-prime" data-t="Programare"><summary>How would you check if a number is prime? What is the complexity?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Încerci divizorii de la 2 până la √n, scris d * d &lt;= n; O(√n).</li><li>0 și 1 nu sunt prime; 2 e singurul prim par.</li><li>Pentru toate numerele până la N: ciurul lui Eratostene.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>bool prim(int n) {
+    if (n &lt; 2) return false;           // 0 și 1 nu sunt prime
+    for (int d = 2; d * d &lt;= n; d++)   // până la √n, fără sqrt
+        if (n % d == 0) return false;
+    return true;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I try dividing it by every number from 2 up to its square root. If none of them divides it, it&#x27;s prime, because if n had a divisor bigger than its square root, it would also have one smaller than it. In code I write the condition as d times d less than or equal to n, to avoid computing square roots. That&#x27;s O(square root of n).</p><p>Zero and one aren&#x27;t prime, and 2 is the only even prime. If I need all the primes up to N, I&#x27;d use the sieve of Eratosthenes instead.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-stackq" data-t="Programare"><summary>What is the difference between a stack and a queue?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Stack: LIFO; push, pop, top în O(1); undo, stiva de apeluri.</li><li>Queue: FIFO; coada la imprimantă, BFS.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int st[100], vf = 0;    // stivă: adaugi și scoți de la același capăt
+st[vf++] = 5;           // push
+st[vf++] = 7;
+int x = st[--vf];       // pop: iese 7, ultimul intrat
+
+int c[100], p = 0, u = 0;   // coadă: adaugi la final, scoți din față
+c[u++] = 5;
+c[u++] = 7;
+int y = c[p++];             // iese 5, primul intrat
+cout &lt;&lt; x &lt;&lt; &#x27; &#x27; &lt;&lt; y;</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>A stack is last in, first out: you add and remove at the same end, like a pile of plates. It&#x27;s used for undo, or for the call stack when functions call each other.</p><p>A queue is first in, first out: you add at the back and remove from the front, like a line at a shop. It&#x27;s used for print jobs or breadth-first search. In both, adding and removing are O(1).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-recur" data-t="Programare"><summary>What is recursion? What are its drawbacks?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Funcția se apelează pe ea însăși și are o condiție de oprire.</li><li>Fiecare apel ocupă loc pe stivă; prea adânc = stack overflow.</li><li>fib(30) recursiv face 2.692.537 de apeluri; cu memorare sau iterativ e O(n).</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int fact(int n) {
+    if (n == 0) return 1;       // condiția de oprire
+    return n * fact(n - 1);     // aceeași problemă, mai mică
+}
+
+int fib(int n) {                // corect, dar exponențial:
+    if (n &lt; 2) return n;        // fib(n - 2) se calculează de două ori
+    return fib(n - 1) + fib(n - 2);
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Recursion is when a function calls itself on a smaller version of the problem, and it needs a stopping condition, or it never ends. For example, the factorial of n is n times the factorial of n minus 1, and the factorial of 0 is 1.</p><p>The drawbacks: every call takes space on the stack, so very deep recursion can cause a stack overflow, and it can repeat work. Recursive Fibonacci computes the same values again and again: fib(30) makes about 2.7 million calls, while with memoisation or a loop it&#x27;s O(n).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bigo" data-t="Programare"><summary>What is the time complexity of binary search, and why?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>O(log n): la fiecare pas rămâne jumătate.</li><li>Merge doar pe un tablou sortat; 10⁶ elemente → cel mult 20 de pași.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int cauta(int v[], int n, int x) {   // v e sortat crescător
+    int st = 0, dr = n - 1;
+    while (st &lt;= dr) {
+        int m = (st + dr) / 2;
+        if (v[m] == x) return m;
+        if (v[m] &lt; x) st = m + 1;    // rămâne jumătatea din dreapta
+        else dr = m - 1;             // sau cea din stânga
+    }
+    return -1;                       // nu există
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>O(log n). Binary search works on a sorted array: you compare the value with the middle element and keep only the half where it can be. Every step halves what&#x27;s left, so after k steps you have n over 2 to the k elements, and you stop when that reaches 1, so k is about log base 2 of n. For a million elements, that&#x27;s at most about 20 steps.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-oop" data-t="Programare"><summary>What is object-oriented programming? What is the difference between overloading and overriding?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Clasă = planul, obiect = instanța. Încapsulare, abstractizare, moștenire, polimorfism.</li><li>Overloading: același nume, alți parametri, ales la compilare.</li><li>Overriding: clasa derivată rescrie o funcție virtual, ales la rulare. O clasă abstractă nu poate fi instanțiată.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>class Forma {
+public:
+    virtual double arie() { return 0; }   // virtual: poate fi rescrisă
+};
+
+class Patrat : public Forma {             // moștenire
+    double l;                             // încapsulare: e privat
+public:
+    Patrat(double x) { l = x; }
+    double arie() { return l * l; }       // overriding
+};
+
+int maxim(int a, int b) { return a &gt; b ? a : b; }           // overloading:
+double maxim(double a, double b) { return a &gt; b ? a : b; }  // același nume
+
+int main() {
+    Forma *f = new Patrat(3);
+    cout &lt;&lt; f-&gt;arie();          // 9: versiunea e aleasă la rulare
+    cout &lt;&lt; maxim(2.5, 1.0);    // compilatorul alege varianta cu double
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Object-oriented programming organises code around objects: a class is the plan, and an object is one instance of it, with its own data and functions. The four main ideas are encapsulation, abstraction, inheritance and polymorphism.</p><p>Overloading is having several functions with the same name but different parameters, and the compiler picks one at compile time. Overriding is when a derived class rewrites a virtual function from the base class, and the right version is chosen at run time, depending on the actual object.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
@@ -445,76 +603,168 @@
 <div class="acc">
 <details class="fc lc" id="a-bmax" data-t="Probleme de bază"><summary>How do you find the largest number in an array?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>O singură trecere: pornești cu primul element, nu cu 0 (pot fi numere negative).</li><li>Compari fiecare element cu maximul de până acum; O(n), memorie O(1).</li><li>La fel pentru minim; poți găsi minimul și maximul în aceeași trecere.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {-4, -2, -9}, n = 3;
+int mx = v[0];                 // nu 0: toate pot fi negative
+for (int i = 1; i &lt; n; i++)
+    if (v[i] &gt; mx) mx = v[i];
+cout &lt;&lt; mx;                    // -2</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I go through the array once. I start by taking the first element as the maximum, not zero, because all the numbers could be negative. Then I compare every other element with the current maximum and replace it when I find a bigger one.</p><p>That&#x27;s O(n) time, because I look at each element once, and O(1) extra memory. The minimum works the same way, and I can find both in the same pass.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bmax2" data-t="Probleme de bază"><summary>How do you find the second largest number in an array?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Ții două variabile: cel mai mare și al doilea; o singură trecere, O(n).</li><li>Dacă x &gt; max: al doilea devine vechiul max, max devine x. Altfel, dacă x &gt; al doilea și x ≠ max, actualizezi al doilea.</li><li>Varianta mai lentă: sortezi, O(n log n). Întreabă ce faci cu valorile egale.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {4, 9, 7, 9}, n = 4;
+int m1 = -2000000000, m2 = -2000000000;   // mai mici decât orice valoare
+for (int i = 0; i &lt; n; i++)
+    if (v[i] &gt; m1) { m2 = m1; m1 = v[i]; }
+    else if (v[i] &gt; m2 &amp;&amp; v[i] != m1) m2 = v[i];
+cout &lt;&lt; m2;                               // 7</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I keep two variables, the largest and the second largest, and go through the array once. If an element is bigger than the largest, the old largest becomes the second, and the element becomes the largest. Otherwise, if it&#x27;s bigger than the second and different from the largest, it becomes the second.</p><p>That&#x27;s O(n). I could also sort the array and look near the end, but that&#x27;s O(n log n), so it&#x27;s slower. I&#x27;d also ask whether equal values count as different, for example in 5, 5, 3.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bdig" data-t="Probleme de bază"><summary>How do you compute the sum of the digits of a number?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Ultima cifră e n % 10; o scoți cu n / 10 (împărțire întreagă); repeți cât timp n &gt; 0.</li><li>Complexitate: numărul de cifre, adică O(log n).</li><li>Același tipar: numărul de cifre, cifra maximă, inversul numărului.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 4072, s = 0;
+while (n &gt; 0) {
+    s += n % 10;    // ultima cifră
+    n /= 10;        // o tai
+}
+cout &lt;&lt; s;          // 13</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I take the last digit with n modulo 10, add it to the sum, then remove it by dividing n by 10 with integer division. I repeat that while n is greater than zero.</p><p>The number of steps is the number of digits, so it&#x27;s O(log n). The same pattern works for counting the digits, finding the largest digit, or reversing the number.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bpalnum" data-t="Probleme de bază"><summary>How do you check if a number is a palindrome?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Construiești inversul: inv = inv · 10 + n % 10, apoi n = n / 10.</li><li>E palindrom dacă inversul e egal cu numărul inițial; păstrezi o copie a lui n.</li><li>O(număr de cifre). Exemplu: 12321 da, 1231 nu.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 12321, cop = n, inv = 0;
+while (n &gt; 0) {
+    inv = inv * 10 + n % 10;   // lipești ultima cifră la invers
+    n /= 10;
+}
+if (inv == cop) cout &lt;&lt; &quot;palindrom&quot;;</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I build the reverse of the number digit by digit. I take the last digit with modulo 10, and add it to the reverse by multiplying the reverse by 10 first. Then I remove the digit by dividing by 10.</p><p>At the end, if the reverse equals the original number, it&#x27;s a palindrome, so I keep a copy of the original before I start. For example, 12321 is a palindrome and 1231 isn&#x27;t. It&#x27;s O(number of digits).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bgcd" data-t="Probleme de bază"><summary>How do you find the greatest common divisor of two numbers?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Algoritmul lui Euclid: cât timp b ≠ 0, (a, b) devine (b, a % b); răspunsul e a.</li><li>Exemplu: (48, 18) → (18, 12) → (12, 6) → (6, 0), deci 6.</li><li>Foarte rapid, O(log min(a, b)). Cel mai mic multiplu comun = a · b / cmmdc.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int cmmdc(int a, int b) {
+    while (b != 0) {          // (48, 18) → (18, 12) → (12, 6) → (6, 0)
+        int r = a % b;
+        a = b; b = r;
+    }
+    return a;
+}
+
+int cmmmc(int a, int b) {
+    return a / cmmdc(a, b) * b;   // împarți întâi, ca să nu depășești
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I&#x27;d use Euclid&#x27;s algorithm. While b isn&#x27;t zero, I replace the pair a, b with b and a modulo b. When b becomes zero, a is the greatest common divisor. For example, 48 and 18 become 18 and 12, then 12 and 6, then 6 and 0, so the answer is 6.</p><p>It&#x27;s very fast, O(log of the smaller number). And once I have the GCD, the least common multiple is a times b divided by the GCD.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bdiv" data-t="Probleme de bază"><summary>How do you find all the divisors of a number?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Mergi cu d de la 1 cât timp d · d ≤ n; dacă d îl divide pe n, ai doi divizori: d și n / d.</li><li>Grijă la pătratele perfecte: dacă d = n / d, îl numeri o dată.</li><li>O(√n) în loc de O(n).</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 36;
+for (int d = 1; d * d &lt;= n; d++)
+    if (n % d == 0) {
+        cout &lt;&lt; d &lt;&lt; &#x27; &#x27;;
+        if (d != n / d) cout &lt;&lt; n / d &lt;&lt; &#x27; &#x27;;   // perechea lui d
+    }</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>Divisors come in pairs: if d divides n, then n divided by d also divides n, and one of the two is at most the square root of n. So I only try d from 1 while d times d is at most n, and each time d divides n I get two divisors, d and n over d.</p><p>If n is a perfect square, d and n over d can be the same, so I count it once. That&#x27;s O(square root of n) instead of O(n).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bfib" data-t="Probleme de bază"><summary>How do you compute the n-th Fibonacci number?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Iterativ: ții ultimele două valori și le aduni, de n ori; O(n), memorie O(1).</li><li>Recursiv simplu e exponențial: recalculează aceleași valori.</li><li>Valorile cresc repede: depășesc un int pe 32 de biți după fib(46).</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 50;
+long long a = 0, b = 1;      // fib(0), fib(1)
+for (int i = 1; i &lt;= n; i++) {
+    long long c = a + b;     // următorul termen
+    a = b; b = c;
+}
+cout &lt;&lt; a;                   // fib(n); long long, ca să încapă</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I do it with a loop. I keep the last two values, start from 0 and 1, and at each step the next value is their sum, then I shift the two values forward. That&#x27;s O(n) time and O(1) memory.</p><p>The simple recursive version is exponential, because it computes the same values again and again. I&#x27;d also watch the size: the values grow fast and don&#x27;t fit in a 32-bit int after about the 46th one.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bdup" data-t="Probleme de bază"><summary>How do you check if an array has duplicate elements?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Brut: compari fiecare pereche, O(n²).</li><li>Sortezi și verifici vecinii: O(n log n).</li><li>Cu un set (hash) sau un vector de frecvență, dacă valorile sunt mici: O(n).</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {3, 8, 1, 8}, n = 4;
+bool dup = false;
+int f[1001] = {0};                 // O(n), dacă valorile sunt între 0 și 1000
+for (int i = 0; i &lt; n; i++)
+    if (++f[v[i]] == 2) dup = true;
+
+sort(v, v + n);                    // sau O(n log n): egalele ajung vecine
+for (int i = 1; i &lt; n; i++)
+    if (v[i] == v[i - 1]) dup = true;</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>The simplest way is to compare every pair, but that&#x27;s O(n squared). Better, I sort the array, and then equal elements end up next to each other, so I only compare neighbours. That&#x27;s O(n log n).</p><p>The fastest is to go through the array once and remember what I&#x27;ve seen, in a hash set, or in a frequency array if the values are small. If I see a value a second time, there&#x27;s a duplicate. That&#x27;s O(n), but it uses extra memory.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bmiss" data-t="Probleme de bază"><summary>An array has the numbers from 1 to n with one missing. How do you find it?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Suma de la 1 la n e n(n + 1) / 2; scazi suma elementelor; diferența e numărul lipsă.</li><li>O(n) timp, O(1) memorie.</li><li>Pentru n mare, atenție la depășire: folosești long long.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {1, 2, 4, 5}, n = 5;      // n - 1 numere din 1..n
+long long s = 0;
+for (int i = 0; i &lt; n - 1; i++) s += v[i];
+cout &lt;&lt; 1LL * n * (n + 1) / 2 - s;  // 15 - 12 = 3</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>The sum of the numbers from 1 to n is n times n plus 1, divided by 2. I add up the elements of the array and subtract that from the formula, and the difference is the missing number.</p><p>That&#x27;s one pass, O(n), with no extra memory. For large n I&#x27;d use a 64-bit integer, so the sum doesn&#x27;t overflow.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bpalstr" data-t="Probleme de bază"><summary>How do you check if a word is a palindrome?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Doi indici: unul la început, unul la sfârșit; compari și te apropii spre mijloc.</li><li>Te oprești la prima diferență; O(n), fără memorie în plus.</li><li>Exemplu: „level”, „radar”. Întreabă dacă contează literele mari și spațiile.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>char s[101] = &quot;radar&quot;;
+int st = 0, dr = strlen(s) - 1;
+bool pal = true;
+while (st &lt; dr) {
+    if (s[st] != s[dr]) pal = false;
+    st++; dr--;                    // te apropii de mijloc
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I use two positions, one at the start and one at the end. I compare the two characters, and if they&#x27;re equal I move both towards the middle. If I find a difference, it&#x27;s not a palindrome. If they meet, it is.</p><p>That&#x27;s O(n) with no extra memory. For example, level and radar are palindromes. I&#x27;d ask whether capital letters and spaces count.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bfreq" data-t="Probleme de bază"><summary>How do you find the most frequent element in an array?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Numeri aparițiile: vector de frecvență dacă valorile sunt mici, altfel un hash map.</li><li>Apoi cauți maximul printre frecvențe; O(n).</li><li>Alternativ: sortezi și numeri secvențele de elemente egale, O(n log n).</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {4, 1, 4, 7, 4, 1}, n = 6;
+int f[1001] = {0}, best = 0;       // valori între 0 și 1000
+for (int i = 0; i &lt; n; i++) f[v[i]]++;
+for (int x = 0; x &lt;= 1000; x++)
+    if (f[x] &gt; f[best]) best = x;
+cout &lt;&lt; best;                      // 4, apare de 3 ori</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I count how many times each value appears, in a frequency array if the values are small, or in a hash map otherwise. Then I go through the counts and keep the value with the largest one. That&#x27;s O(n).</p><p>Another way is to sort the array, so equal values are next to each other, and count the length of each run. That&#x27;s O(n log n) but needs no extra structure.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-brev" data-t="Probleme de bază"><summary>How do you reverse an array in place?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Doi indici, la capete; interschimbi elementele și te apropii spre mijloc.</li><li>n / 2 interschimbări; O(n), memorie O(1).</li><li>„In place” = fără un al doilea vector.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {1, 2, 3, 4, 5}, n = 5;
+int st = 0, dr = n - 1;
+while (st &lt; dr) {
+    swap(v[st], v[dr]);   // capetele își schimbă locul
+    st++; dr--;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I use two positions, one at the start and one at the end. I swap the two elements, then move both towards the middle, and stop when they meet. That&#x27;s n over 2 swaps, so O(n), and in place means I don&#x27;t need a second array, so the extra memory is O(1).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bbin" data-t="Probleme de bază"><summary>How do you convert a number to binary?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Împarți repetat la 2 și notezi resturile; citite invers, dau numărul în binar.</li><li>Exemplu: 13 → resturi 1, 0, 1, 1 → 1101.</li><li>O(log n) pași, câte unul pe bit.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 13, b[32], k = 0;
+while (n &gt; 0) {
+    b[k++] = n % 2;      // restul împărțirii la 2
+    n /= 2;
+}
+for (int i = k - 1; i &gt;= 0; i--) cout &lt;&lt; b[i];   // invers: 1101</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I divide the number by 2 again and again and write down the remainders. Read from the last to the first, they give the binary number. For example, 13 gives the remainders 1, 0, 1 and 1, so 13 is 1101 in binary. That takes O(log n) steps, one for each bit.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bsorted" data-t="Probleme de bază"><summary>How do you check if an array is sorted?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Compari fiecare element cu următorul; dacă vreodată a[i] &gt; a[i + 1], nu e sortat.</li><li>O singură trecere, O(n); nu trebuie să sortezi.</li><li>Întreabă dacă e crescător sau descrescător și dacă se permit valori egale.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {1, 3, 3, 8}, n = 4;
+bool ok = true;
+for (int i = 0; i + 1 &lt; n; i++)
+    if (v[i] &gt; v[i + 1]) ok = false;   // o pereche în ordine greșită</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>I compare every element with the next one. If I ever find an element bigger than the one after it, the array isn&#x27;t sorted in increasing order, and I can stop. If I reach the end, it&#x27;s sorted. That&#x27;s one pass, O(n), so there&#x27;s no need to sort it to check. I&#x27;d ask whether equal neighbours are allowed.</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>
 <details class="fc lc" id="a-bleap" data-t="Probleme de bază"><summary>How do you check if a year is a leap year?<svg class="kc" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="b">
 <p class="sh">Pe scurt</p><ul><li>Divizibil cu 4, dar nu cu 100, cu excepția celor divizibili cu 400.</li><li>Exemple: 2024 da, 1900 nu, 2000 da.</li><li>O(1): doar câteva operații cu modulo.</li></ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>bool bisect(int an) {
+    return (an % 4 == 0 &amp;&amp; an % 100 != 0) || an % 400 == 0;
+}</code></pre></div>
 <div class="ans"><p class="ah">Răspunsul, în engleză</p><p>A year is a leap year if it&#x27;s divisible by 4 but not by 100, unless it&#x27;s also divisible by 400. So 2024 is a leap year, 1900 isn&#x27;t, and 2000 is. It&#x27;s just a few modulo checks, so O(1).</p></div>
 <button class="know" type="button"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează că o știi</span></button>
 </div></details>

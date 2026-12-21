@@ -419,3 +419,4 @@ details.qa[open]>summary{color:var(--acc-ink)}
 .qze{margin:12px 0 0;padding:10px 14px;font-size:14.5px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
 .qza{margin-top:12px}
 .fc .b>.wq{margin:2px 0 10px;padding:10px 14px;border-left:3px solid var(--acc);background:var(--acc-bg);color:var(--acc-ink);border-radius:0 8px 8px 0;font-size:14.5px;overflow-wrap:anywhere}
+pre.code{overflow-x:auto}
