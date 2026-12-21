@@ -31,8 +31,8 @@
 <article class="doc">
 <nav class="crumbs" aria-label="Unde ești"><a href="index.html">Acasă</a><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg><span>Pregătire</span></nav>
 <h1>Programare: conceptele</h1>
-<p class="lede">Fără cod. Fiecare concept e explicat în cuvinte, cu o imagine ușor de ținut minte, faptele de știut și întrebări cu care te verifici. Codul îl ai în lecțiile tale pbinfo.</p>
-<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~36 min de citit</span><button class="learn" type="button" data-p="programare" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
+<p class="lede">Fiecare concept e explicat în cuvinte, cu o imagine ușor de ținut minte, faptele de știut și întrebări cu care te verifici. Unde ajută, ai și un „Pe scurt, în C++”: cod scurt, în stilul de la pbinfo, cu comentarii despre ce face fiecare linie.</p>
+<div class="meta"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>~46 min de citit</span><button class="learn" type="button" data-p="programare" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17.5 19 7"/></svg><span>Marchează ca învățată</span></button></div>
 <details class="toc-m"><summary>Pe această pagină <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><nav class="toc"><a href="#ce-s-a-intrebat-la-polyu">Ce s-a întrebat la PolyU</a><a href="#cum-inveti-de-aici">Cum înveți de aici</a><a href="#1-bazele">1. Bazele</a><a href="#2-complexitatea">2. Complexitatea</a><a href="#3-structuri-de-date">3. Structuri de date</a><a href="#4-algoritmi">4. Algoritmi</a><a href="#5-memoria-si-numerele">5. Memoria și numerele</a><a href="#6-programarea-orientata-pe-obiecte">6. Programarea orientată pe obiecte</a><a href="#7-limbaje-si-unelte">7. Limbaje și unelte</a><a href="#probleme-clasice-in-cuvinte">Probleme clasice, în cuvinte</a><a href="#recapitulare">Recapitulare</a><a href="#cum-vorbesti-despre-cod">Cum vorbești despre cod</a><a href="#experienta-ta-de-programare">Experiența ta de programare</a><a href="#quiz">Quiz</a></nav></details>
 <div class="content">
 
@@ -106,6 +106,13 @@
 <li>În Python, for merge direct peste elementele unei liste, nu doar peste indici.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>loop</i> <i>iteration</i> <i>condition</i> <i>infinite loop</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 10, s = 0;
+for (int i = 1; i &lt;= n; i++)   // for: știi de câte ori repeți
+    s += i;
+while (n &gt; 0) {                // while: repeți până se îndeplinește ceva
+    s += n % 10;
+    n /= 10;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Which loop do you use to count the digits of a number, and why?</summary><div class="qa-a">while: you don't know in advance how many digits it has. You cut off the last digit, dividing by 10, until the number becomes 0.</div></details>
 <details class="qa"><summary>How is do-while different?</summary><div class="qa-a">It checks the condition after running the body, so the body runs at least once.</div></details>
@@ -135,6 +142,14 @@
 <li><b>Regula din concursuri:</b> C++ face în jur de 10⁸ operații simple pe secundă. Pentru n = 10⁶, O(n log n) merge, dar O(n²) nu (10¹² operații).</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>time complexity</i> <i>space complexity</i> <i>worst case</i> <i>constant</i> <i>logarithmic</i> <i>linear</i> <i>quadratic</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {4, 9, 2, 7}, n = 4, cnt = 0;
+cout &lt;&lt; v[2];                       // O(1): un singur pas, oricât de mare e n
+int mx = v[0];
+for (int i = 1; i &lt; n; i++)         // O(n): un pas pe element
+    if (v[i] &gt; mx) mx = v[i];
+for (int i = 0; i &lt; n; i++)         // O(n²): pentru fiecare i, toți j
+    for (int j = i + 1; j &lt; n; j++)
+        if (v[i] + v[j] == 11) cnt++;</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>What is the complexity of finding the maximum in an unsorted array, and why can't it be better?</summary><div class="qa-a">O(n). You have to look at every element at least once, otherwise the maximum could be exactly the one you skipped.</div></details>
 <details class="qa"><summary>Two nested loops, each up to n. What is the complexity?</summary><div class="qa-a">O(n²): for each of the outer loop's n passes, the inner loop takes n steps.</div></details>
@@ -165,6 +180,20 @@
 <li><b>Când alegi ce:</b> dacă accesezi des după poziție, array. Dacă inserezi și ștergi des la început sau la mijloc, listă înlănțuită.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>contiguous memory</i> <i>fixed size</i> <i>random access</i> <i>node</i> <i>pointer</i> <i>dynamic array</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>struct Nod { int val; Nod *urm; };   // listă înlănțuită
+
+int main() {
+    int v[100] = {1, 2, 4, 5}, n = 4, k = 2, x = 3;
+    // tablou: memorie continuă, v[k] e acces direct, O(1)
+    // inserarea la poziția k mută tot ce e după ea: O(n)
+    for (int i = n; i &gt; k; i--) v[i] = v[i - 1];
+    v[k] = x; n++;
+
+    // listă: inserarea după un nod p e O(1),
+    // dar ca să ajungi la al k-lea element mergi pas cu pas, O(k)
+    Nod *p = new Nod; p-&gt;val = 1; p-&gt;urm = NULL;
+    Nod *q = new Nod; q-&gt;val = x; q-&gt;urm = p-&gt;urm; p-&gt;urm = q;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why is accessing the i-th element of an array O(1)?</summary><div class="qa-a">The elements are stored in a row and have the same size, so its address = start address + i × element size. You don't walk through anything.</div></details>
 <details class="qa"><summary>You often need to insert at the start of a sequence. What do you choose?</summary><div class="qa-a">A linked list: inserting at the start is O(1). In an array you would have to shift every element, which is O(n).</div></details>
@@ -184,6 +213,16 @@
 <li>La școală le-ai făcut cu un tablou: stiva are un indice pentru vârf, coada are doi, pentru început și sfârșit.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>LIFO</i> <i>FIFO</i> <i>push</i> <i>pop</i> <i>top / peek</i> <i>front</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int st[100], vf = 0;    // stivă: adaugi și scoți de la același capăt
+st[vf++] = 5;           // push
+st[vf++] = 7;
+int x = st[--vf];       // pop: iese 7, ultimul intrat
+
+int c[100], p = 0, u = 0;   // coadă: adaugi la final, scoți din față
+c[u++] = 5;
+c[u++] = 7;
+int y = c[p++];             // iese 5, primul intrat
+cout &lt;&lt; x &lt;&lt; &#x27; &#x27; &lt;&lt; y;</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>You push 1, 2, 3 into a stack and into a queue. In what order do they come out?</summary><div class="qa-a">From the stack 3, 2, 1. From the queue 1, 2, 3.</div></details>
 <details class="qa"><summary>How do you check with a stack whether brackets are closed correctly?</summary><div class="qa-a">Push every opening bracket. At a closing one, its partner must be on top, and you pop it. At the end the stack must be empty.</div></details>
@@ -219,6 +258,22 @@
 <li><b>Parcurgeri:</b> preordine (nod, stânga, dreapta), inordine (stânga, nod, dreapta) și postordine (stânga, dreapta, nod). Inordinea unui BST dă valorile sortate.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>root</i> <i>node</i> <i>leaf</i> <i>height</i> <i>binary search tree</i> <i>balanced</i> <i>traversal</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>struct Nod { int val; Nod *st, *dr; };
+
+Nod *insereaza(Nod *r, int x) {        // arbore binar de căutare
+    if (r == NULL) {
+        r = new Nod; r-&gt;val = x; r-&gt;st = r-&gt;dr = NULL;
+    } else if (x &lt; r-&gt;val) r-&gt;st = insereaza(r-&gt;st, x);   // mai mic: stânga
+    else r-&gt;dr = insereaza(r-&gt;dr, x);                     // mai mare: dreapta
+    return r;
+}
+
+void inordine(Nod *r) {                // stânga, nod, dreapta: valori sortate
+    if (r == NULL) return;
+    inordine(r-&gt;st);
+    cout &lt;&lt; r-&gt;val &lt;&lt; &#x27; &#x27;;
+    inordine(r-&gt;dr);
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>You insert 1, 2, 3, 4, 5, in that order, into a BST. What happens?</summary><div class="qa-a">Each value goes to the right of the previous one, so the tree becomes a chain and search is O(n).</div></details>
 <details class="qa"><summary>Which traversal of a BST gives the values in sorted order?</summary><div class="qa-a">In-order: left subtree, then the node, then the right subtree.</div></details>
@@ -237,6 +292,18 @@
 <li><b>Dijkstra</b> găsește drumul cel mai scurt când muchiile au costuri pozitive.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>vertex / node</i> <i>edge</i> <i>directed</i> <i>weighted</i> <i>BFS</i> <i>DFS</i> <i>shortest path</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int a[101][101], n, d[101], c[101];   // d[x] = câte muchii până la x
+
+void bfs(int s) {                     // drumul cu cele mai puține muchii
+    for (int i = 1; i &lt;= n; i++) d[i] = -1;
+    int st = 0, dr = 0;
+    c[dr++] = s; d[s] = 0;
+    while (st &lt; dr) {
+        int x = c[st++];
+        for (int y = 1; y &lt;= n; y++)
+            if (a[x][y] &amp;&amp; d[y] == -1) { d[y] = d[x] + 1; c[dr++] = y; }
+    }
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>You want the fewest stops between two metro stations. Which algorithm do you use?</summary><div class="qa-a">BFS: every link counts the same, and BFS reaches each station by the path with the fewest edges.</div></details>
 <details class="qa"><summary>And if you want the shortest distance in kilometres?</summary><div class="qa-a">Dijkstra, because the edges have different costs, all positive.</div></details>
@@ -263,6 +330,22 @@
 <li>Dacă tabloul nu e sortat și cauți o singură dată, sortarea (O(n log n)) costă mai mult decât o căutare liniară.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>linear search</i> <i>binary search</i> <i>sorted</i> <i>halve the range</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int liniar(int v[], int n, int x) {      // O(n), merge pe orice tablou
+    for (int i = 0; i &lt; n; i++)
+        if (v[i] == x) return i;
+    return -1;
+}
+
+int binar(int v[], int n, int x) {       // O(log n), doar pe tablou sortat
+    int st = 0, dr = n - 1;
+    while (st &lt;= dr) {
+        int m = (st + dr) / 2;
+        if (v[m] == x) return m;
+        if (v[m] &lt; x) st = m + 1;        // rămâne jumătatea din dreapta
+        else dr = m - 1;                 // sau cea din stânga
+    }
+    return -1;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How many steps does binary search take on a million elements?</summary><div class="qa-a">At most 20, because 2²⁰ ≈ 1.05 million.</div></details>
 <details class="qa"><summary>Why doesn't binary search work on an unsorted array?</summary><div class="qa-a">When you compare with the middle, you don't know which half the element is in, so you can't discard either half.</div></details>
@@ -289,6 +372,14 @@
 <li><b>Exemplu, bubble sort pe 5 1 4 2 8 0:</b> după prima trecere ai 1 4 2 5 0 8, iar 8 a ajuns la final.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>stable</i> <i>in place</i> <i>pivot</i> <i>merge</i> <i>divide and conquer</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {5, 2, 4, 1, 3}, n = 5;
+// sortare prin inserție: O(n²), dar rapidă pe date aproape sortate
+for (int i = 1; i &lt; n; i++) {
+    int x = v[i], j = i - 1;
+    while (j &gt;= 0 &amp;&amp; v[j] &gt; x) { v[j + 1] = v[j]; j--; }
+    v[j + 1] = x;
+}
+sort(v, v + n);   // din &lt;algorithm&gt;: O(n log n)</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why is merge sort always O(n log n)?</summary><div class="qa-a">The array is halved log n times, and on each level the merging goes through all n elements.</div></details>
 <details class="qa"><summary>When is quicksort slow?</summary><div class="qa-a">When the pivot splits badly, i.e. it is always the smallest or largest element (for example on an already sorted array with the first element as pivot). Then there are n levels, so O(n²).</div></details>
@@ -309,6 +400,15 @@
 <li>Orice recursie se poate scrie și iterativ, la nevoie cu o stivă proprie.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>base case</i> <i>recursive call</i> <i>call stack</i> <i>stack overflow</i> <i>memoization</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int fact(int n) {
+    if (n == 0) return 1;       // condiția de oprire
+    return n * fact(n - 1);     // aceeași problemă, mai mică
+}
+
+int fib(int n) {                // corect, dar exponențial:
+    if (n &lt; 2) return n;        // fib(n - 2) se calculează de două ori
+    return fib(n - 1) + fib(n - 2);
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>What happens if you forget the base case?</summary><div class="qa-a">The function calls itself forever until the call stack fills up: a stack overflow.</div></details>
 <details class="qa"><summary>Why is recursive Fibonacci slow?</summary><div class="qa-a">fib(n) calls fib(n − 1) and fib(n − 2), which recompute the same values many times. The number of calls grows exponentially.</div></details>
@@ -325,6 +425,20 @@
 <li><b>Backtracking:</b> construiești soluția pas cu pas și te întorci când un pas nu mai poate duce la o soluție. Exemple: permutările, problema celor 8 regine, sudoku. E adesea exponențial.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>divide and conquer</i> <i>greedy</i> <i>dynamic programming</i> <i>backtracking</i> <i>optimal</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int b[] = {4, 3, 1}, s = 6;          // monede de 4, 3 și 1; vrei suma 6
+// greedy: iei mereu cea mai mare monedă care încape → 4 + 1 + 1 = 3 monede
+int k = 0, r = s;
+for (int i = 0; i &lt; 3; i++)
+    while (r &gt;= b[i]) { r -= b[i]; k++; }
+// programare dinamică: m[x] = minimul de monede pentru suma x → 3 + 3 = 2 monede
+int m[101];
+m[0] = 0;
+for (int x = 1; x &lt;= s; x++) {
+    m[x] = 1000000;
+    for (int i = 0; i &lt; 3; i++)
+        if (b[i] &lt;= x &amp;&amp; m[x - b[i]] + 1 &lt; m[x]) m[x] = m[x - b[i]] + 1;
+}
+cout &lt;&lt; k &lt;&lt; &#x27; &#x27; &lt;&lt; m[s];            // 3 2</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>You have coins of 1, 3 and 4 and want to make 6 with as few coins as possible. What does greedy give, and is it right?</summary><div class="qa-a">Greedy takes 4, then 1 and 1: 3 coins. The optimum is 3 + 3, so 2 coins. So greedy isn't always right; dynamic programming finds the optimum.</div></details>
 <details class="qa"><summary>How is dynamic programming different from divide and conquer?</summary><div class="qa-a">In dynamic programming the subproblems repeat, so you store their results. In divide and conquer the pieces are independent.</div></details>
@@ -349,6 +463,24 @@
 <li>Pe un sistem de 64 de biți, un pointer are 8 octeți, un int are 4, iar un long long are 8.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>stack</i> <i>heap</i> <i>pointer</i> <i>reference</i> <i>dynamic allocation</i> <i>memory leak</i> <i>null pointer</i> <i>pass by value / by reference</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>void valoare(int x)    { x += 10; }      // primește o copie
+void referinta(int &amp;x) { x += 10; }      // lucrează pe original
+int contor() {
+    static int k = 0;                    // static: își păstrează valoarea
+    return ++k;
+}
+
+int main() {
+    int a = 1;                 // pe stivă
+    int *p = &amp;a;               // p ține adresa lui a
+    *p = 2;                    // a devine 2
+    valoare(a);                // a rămâne 2
+    referinta(a);              // a devine 12
+    int *h = new int[1000];    // pe heap: o eliberezi tu
+    delete[] h;
+    contor(); contor();
+    cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; contor();   // 12 3
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why do you need dynamic memory allocation?</summary><div class="qa-a">When you don't know the size at compile time (for example n read from input), or when data has to outlive the function that created it.</div></details>
 <details class="qa"><summary>A function receives a number by value and adds 10 to it. Does the variable in main change?</summary><div class="qa-a">No: the function changed a copy. By reference, it would change.</div></details>
@@ -372,6 +504,13 @@
 <li><b>i++ și ++i:</b> i++ dă valoarea veche, apoi crește; ++i crește întâi, apoi dă valoarea nouă.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>integer division</i> <i>remainder / modulo</i> <i>overflow</i> <i>floating point</i> <i>two's complement</i> <i>ASCII</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>cout &lt;&lt; 7 / 2 &lt;&lt; &#x27; &#x27;;             // 3: împărțire între întregi
+cout &lt;&lt; 7.0 / 2 &lt;&lt; &#x27; &#x27;;           // 3.5: unul e real
+cout &lt;&lt; -7 % 2 &lt;&lt; &#x27; &#x27;;            // -1 în C++ (în Python ar fi 1)
+cout &lt;&lt; (0.1 + 0.2 == 0.3) &lt;&lt; &#x27; &#x27;;   // 0: 0.1 nu se scrie exact în baza 2
+int i = 5, a = i++, b = ++i;      // a = 5, apoi i = 6, apoi i = 7, b = 7
+cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27; &#x27; &lt;&lt; i;   // 5 7 7
+long long x = 2000000000LL * 2;   // int ar depăși 2³¹ − 1</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>What is 7 / 2 with ints, and how do you get 3.5?</summary><div class="qa-a">3. To get 3.5, make one of the numbers real before dividing (7.0 / 2). Multiplying by 1.0 after the division is too late: the result stays 3.</div></details>
 <details class="qa"><summary>What is −7 % 2 in C++, and in Python?</summary><div class="qa-a">−1 in C++, 1 in Python. That is why the odd test is "the remainder mod 2 is not 0", not "the remainder is 1".</div></details>
@@ -396,6 +535,22 @@
 <li><b>public, private, protected:</b> public înseamnă că oricine are acces; private, doar clasa; protected, clasa și cele derivate din ea.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>class</i> <i>object / instance</i> <i>constructor</i> <i>encapsulation</i> <i>abstraction</i> <i>inheritance</i> <i>polymorphism</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>class Cont {
+    double sold;                         // încapsulare: date private
+public:
+    Cont() { sold = 0; }                 // constructor
+    void depune(double x) {
+        if (x &gt; 0) sold += x;            // metoda verifică regulile
+    }
+    double getSold() { return sold; }
+};
+
+int main() {
+    Cont c;                              // c e un obiect, Cont e clasa
+    c.depune(100);
+    c.depune(-5);                        // ignorat
+    cout &lt;&lt; c.getSold();                 // 100
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>What is the difference between a class and an object?</summary><div class="qa-a">The class is the description, the type; an object is a concrete instance created from it. You can create as many objects from a class as you like.</div></details>
 <details class="qa"><summary>Why do you make data private?</summary><div class="qa-a">So it can only be changed through methods that check the rules (encapsulation). For example, a bank balance can't be set directly to a wrong value.</div></details>
@@ -414,6 +569,25 @@
 <li>În Java, o <b>interfață</b> e un tip care are doar metode abstracte.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>overloading</i> <i>overriding</i> <i>virtual function</i> <i>abstract class</i> <i>pure virtual</i> <i>interface</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>class Forma {                                  // clasă abstractă
+public:
+    virtual double arie() = 0;                 // funcție virtuală pură
+};
+class Patrat : public Forma {
+    double l;
+public:
+    Patrat(double x) { l = x; }
+    double arie() { return l * l; }            // overriding
+};
+
+int maxim(int a, int b) { return a &gt; b ? a : b; }           // overloading:
+double maxim(double a, double b) { return a &gt; b ? a : b; }  // același nume
+
+int main() {
+    Forma *f = new Patrat(3);    // Forma f; nu merge: e abstractă
+    cout &lt;&lt; f-&gt;arie();           // 9, versiunea aleasă la rulare
+    cout &lt;&lt; maxim(2, 5);         // varianta cu int, aleasă la compilare
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Can you create an object from an abstract class?</summary><div class="qa-a">No. You can only derive from it and create objects of the derived classes that implement the pure virtual functions.</div></details>
 <details class="qa"><summary>Which is decided at run time, overloading or overriding?</summary><div class="qa-a">Overriding, through virtual functions. Overloading is decided at compile time, by the parameters.</div></details>
@@ -487,6 +661,20 @@
 <li><b>Unit test:</b> verifici automat o funcție mică pe intrări al căror rezultat îl știi.</li>
 </ul>
 <p class="kw"><b>În engleză:</b> <i>debugging</i> <i>breakpoint</i> <i>edge case</i> <i>unit test</i> <i>stress test</i> <i>reproduce the bug</i></p>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>bool prim(int n) {
+    if (n &lt; 2) return false;
+    for (int d = 2; d * d &lt;= n; d++)
+        if (n % d == 0) return false;
+    return true;
+}
+
+int main() {
+    // cazuri mici și margini: 0, 1, 2, un pătrat perfect (9, 25)
+    int t[] = {0, 1, 2, 3, 9, 25, 29};
+    for (int i = 0; i &lt; 7; i++)
+        cout &lt;&lt; t[i] &lt;&lt; &#x27;:&#x27; &lt;&lt; prim(t[i]) &lt;&lt; &#x27; &#x27;;   // aștept 0 0 1 1 0 0 1
+    // la un bug: afișezi valorile intermediare și vezi unde se strică
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Your program fails on a large test. What do you do?</summary><div class="qa-a">Reproduce the error, then compare it on many small random tests against a brute-force solution. Stop at the smallest failing test and trace it step by step.</div></details>
 </div>
@@ -504,6 +692,11 @@
 <li><b>Cost:</b> O(n) timp, O(1) memorie.</li>
 <li><b>Capcana:</b> nu porni maximul de la 0, pentru că dacă toate numerele sunt negative ar ieși 0. Un tablou gol nu are maxim.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {-4, -2, -9}, n = 3;
+int mx = v[0];                 // nu 0: toate pot fi negative
+for (int i = 1; i &lt; n; i++)
+    if (v[i] &gt; mx) mx = v[i];
+cout &lt;&lt; mx;                    // -2</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why do you start the maximum from the first element, not from 0?</summary><div class="qa-a">If all the numbers are negative, 0 isn't in the array, but it would come out as the answer.</div></details>
 </div>
@@ -517,6 +710,12 @@
 <li><b>Cost:</b> n/2 interschimbări, adică O(n) timp și O(1) memorie. „In place” înseamnă fără un alt tablou.</li>
 <li><b>Capcana:</b> te oprești la mijloc. Dacă mergi până la capăt, fiecare pereche e schimbată de două ori și tabloul revine la cum era.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {1, 2, 3, 4, 5}, n = 5;
+int st = 0, dr = n - 1;
+while (st &lt; dr) {
+    swap(v[st], v[dr]);   // capetele își schimbă locul
+    st++; dr--;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>What happens if you swap across the whole array instead of only up to the middle?</summary><div class="qa-a">Every pair is swapped twice, so the array ends up unchanged.</div></details>
 </div>
@@ -535,6 +734,15 @@
 <li><b>Cost:</b> O(numărul de cifre), adică O(log n).</li>
 <li><b>Capcana:</b> zerourile de la final se pierd la inversare, iar numerele negative trebuie tratate separat.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int n = 1221, cop = n, s = 0, inv = 0;
+while (n &gt; 0) {
+    int c = n % 10;           // ultima cifră
+    s += c;                   // suma cifrelor
+    inv = inv * 10 + c;       // inversul
+    n /= 10;                  // tai ultima cifră
+}
+cout &lt;&lt; s &lt;&lt; &#x27; &#x27; &lt;&lt; inv;      // 6 1221
+if (inv == cop) cout &lt;&lt; &quot; palindrom&quot;;</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How do you get the last digit of a number, and how do you remove it?</summary><div class="qa-a">The last digit is the remainder when dividing by 10. You remove it with integer division by 10.</div></details>
 </div>
@@ -549,6 +757,12 @@
 <li><b>Cost:</b> O(√n) pentru un număr. Pentru toate numerele până la N folosești ciurul lui Eratostene (sieve of Eratosthenes), O(N log log N).</li>
 <li><b>Capcana:</b> 0 și 1 nu sunt prime, iar 2 e singurul număr prim par.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>bool prim(int n) {
+    if (n &lt; 2) return false;           // 0 și 1 nu sunt prime
+    for (int d = 2; d * d &lt;= n; d++)   // până la √n, fără sqrt
+        if (n % d == 0) return false;
+    return true;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why do you stop at √n when checking whether n is prime?</summary><div class="qa-a">If n = a × b and both factors were bigger than √n, their product would be bigger than n. So at least one divisor is ≤ √n.</div></details>
 </div>
@@ -562,6 +776,17 @@
 <li><b>Cost:</b> O(log min(a, b)).</li>
 <li><b>Capcana:</b> la cmmmc împarți întâi și abia apoi înmulțești, ca să nu depășești int-ul.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int cmmdc(int a, int b) {
+    while (b != 0) {          // (48, 18) → (18, 12) → (12, 6) → (6, 0)
+        int r = a % b;
+        a = b; b = r;
+    }
+    return a;
+}
+
+int cmmmc(int a, int b) {
+    return a / cmmdc(a, b) * b;   // împarți întâi, ca să nu depășești
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How do you compute the lcm from the gcd?</summary><div class="qa-a">a × b / gcd. Compute it as a / gcd × b, so the product doesn't overflow.</div></details>
 </div>
@@ -576,6 +801,23 @@
 <li><b>Cu memorare</b> (dynamic programming): O(n).</li>
 <li><b>Capcana:</b> fib(50) = 12.586.269.025 nu încape în int, deci îți trebuie long long.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>long long memo[91];          // 0 = încă necalculat
+
+long long fib(int n) {       // recursiv, dar fiecare valoare se calculează o dată
+    if (n &lt; 2) return n;
+    if (memo[n] != 0) return memo[n];
+    return memo[n] = fib(n - 1) + fib(n - 2);
+}
+
+int main() {
+    int n = 50;
+    long long a = 0, b = 1;  // iterativ: O(n), fără memorie în plus
+    for (int i = 1; i &lt;= n; i++) {
+        long long c = a + b;
+        a = b; b = c;
+    }
+    cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; fib(n);   // amândouă 12586269025
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How do you make recursive Fibonacci fast?</summary><div class="qa-a">With memoisation: store each computed fib(k) in an array and never recompute it.</div></details>
 </div>
@@ -588,6 +830,16 @@
 <li><b>Exemplu:</b> 5 1 4 2 8 0 devine, după prima trecere, 1 4 2 5 0 8.</li>
 <li><b>Cost:</b> te oprești când o trecere nu mai schimbă nimic, deci e O(n) pe un tablou deja sortat și O(n²) în rest.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {5, 1, 4, 2, 8}, n = 5;
+bool schimbat = true;
+for (int k = 0; k &lt; n - 1 &amp;&amp; schimbat; k++) {
+    schimbat = false;
+    for (int i = 0; i &lt; n - 1 - k; i++)    // cel mai mare urcă la final
+        if (v[i] &gt; v[i + 1]) {
+            swap(v[i], v[i + 1]);
+            schimbat = true;
+        }
+}                                          // fără schimbări: e sortat, te oprești</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why is bubble sort O(n) on an already sorted array?</summary><div class="qa-a">The first pass makes no swaps, so the algorithm stops after n − 1 comparisons.</div></details>
 </div>
@@ -601,6 +853,13 @@
 <li><b>Cost:</b> O(n).</li>
 <li><b>Capcana:</b> în C++, −35 % 2 dă −1, nu 1. Testul „restul e 1” pierde numerele negative; „restul e diferit de 0” le prinde.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {35, 12, 17, 91, 33}, n = 5, cnt = 0;
+for (int i = 0; i &lt; n; i++) {
+    int u = v[i] % 10;          // cifra unităților
+    int z = v[i] / 10 % 10;     // cifra zecilor
+    if (u % 2 == 1 &amp;&amp; z % 2 == 1) cnt++;
+}
+cout &lt;&lt; cnt;                    // 35, 17, 91, 33 → 4 (12 e par)</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How do you find the tens digit of a number?</summary><div class="qa-a">Divide by 10 to remove the units, then take the remainder mod 10.</div></details>
 </div>
@@ -612,6 +871,13 @@
 <li><b>Cerința:</b> pentru numerele de la 1 la n afișezi Fizz la multiplii de 3, Buzz la multiplii de 5, FizzBuzz la multiplii amândurora (adică de 15) și numărul în rest.</li>
 <li><b>Capcana:</b> verifici întâi 15. Dacă verifici întâi 3, la 15 afișezi doar Fizz.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>for (int i = 1; i &lt;= 15; i++) {
+    if (i % 15 == 0) cout &lt;&lt; &quot;FizzBuzz&quot;;   // întâi 15: e și multiplu de 3
+    else if (i % 3 == 0) cout &lt;&lt; &quot;Fizz&quot;;
+    else if (i % 5 == 0) cout &lt;&lt; &quot;Buzz&quot;;
+    else cout &lt;&lt; i;
+    cout &lt;&lt; &#x27;\n&#x27;;
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>Why must the test for 15 come first?</summary><div class="qa-a">15 is also a multiple of 3. If the test for 3 comes first, the program stops there and prints Fizz.</div></details>
 </div>
@@ -625,6 +891,13 @@
 <li><b>Cost:</b> O(n).</li>
 <li><b>Capcana:</b> dacă te întreabă de propoziții, trebuie să ignori majusculele și spațiile (de ex. „Never odd or even”).</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>char s[101] = &quot;radar&quot;;
+int st = 0, dr = strlen(s) - 1;
+bool pal = true;
+while (st &lt; dr) {
+    if (s[st] != s[dr]) pal = false;
+    st++; dr--;                    // te apropii de mijloc
+}</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>How many comparisons do you need for a word of length n?</summary><div class="qa-a">At most n/2.</div></details>
 </div>
@@ -638,6 +911,14 @@
 <li>Varianta naivă, în care compari fiecare element cu fiecare, e O(n²).</li>
 <li><b>Exemplu:</b> în 3 7 3 1 7 3 9 0 7, atât 3, cât și 7 apar de câte 3 ori; ele sunt și duplicatele.</li>
 </ul>
+<p class="sh">Pe scurt, în C++</p><div class="cb"><pre class="code"><code>int v[] = {4, 1, 4, 7, 4, 1}, n = 6;
+int f[1001] = {0}, best = 0;       // valori între 0 și 1000
+for (int i = 0; i &lt; n; i++) f[v[i]]++;
+for (int x = 0; x &lt;= 1000; x++) {
+    if (f[x] &gt; f[best]) best = x;  // cel mai frecvent
+    if (f[x] &gt;= 2) cout &lt;&lt; x &lt;&lt; &#x27; &#x27;;   // duplicatele: 1 4
+}
+cout &lt;&lt; &#x27;\n&#x27; &lt;&lt; best;              // 4</code></pre></div>
 <div class="self"><p class="sh">Verifică-te</p>
 <details class="qa"><summary>The values go up to a billion. Does a frequency array still work?</summary><div class="qa-a">No, you would need an array with a billion positions. Sort instead, or use a dictionary.</div></details>
 </div>
